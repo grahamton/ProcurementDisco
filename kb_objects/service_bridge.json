@@ -1,0 +1,30 @@
+{
+  "id": "feature_service_bridge",
+  "type": "feature",
+  "title": "ServiceNow Service Bridge integration",
+  "summary": "Service Bridge extends catalog items into ServiceNow, provides ordering within ServiceNow, and exposes order placement, order status, invoice, and tracking APIs with catalog content delivered as flat files.",
+  "audience": ["procurement_admin", "integration_engineer", "it_admin"],
+  "channels": ["servicenow_service_bridge"],
+  "regions": ["global"],
+  "source": {
+    "source_type": "pdf",
+    "source_ref": "corpus_clean/e-procurement-guide.txt#service-bridge",
+    "last_verified": "2026-02-11"
+  },
+  "workflow": {
+    "trigger_intents": ["integration_path_select"],
+    "prerequisites": ["ServiceNow instance available"],
+    "steps": [],
+    "exceptions": []
+  },
+  "integration": {
+    "methods": ["api", "flat_file_sftp"],
+    "supported_documents": [],
+    "constraints": ["Catalog content delivered as flat file"],
+    "estimated_timeline": {"min_weeks": 2, "max_weeks": 8},
+    "testing_checklist": ["Validate catalog ingest", "Test order status and tracking APIs"]
+  },
+  "tool_hooks": [],
+  "faq": [],
+  "related": []
+}

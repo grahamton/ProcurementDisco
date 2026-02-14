@@ -1,0 +1,70 @@
+- id: gold-001
+  intent: integration_path_select
+  prompt: "We need approvals and an integrated catalog in our procurement system. What integration path should we use?"
+  expected:
+    citations_required: true
+    output_contains: ["recommendation", "timeline"]
+    tool_call: "none"
+- id: gold-002
+  intent: punchout_end_to_end
+  prompt: "Explain the punchout flow end to end and which EDI documents appear."
+  expected:
+    citations_required: true
+    output_contains: ["EDI 850", "EDI 810", "approval"]
+    tool_call: "none"
+- id: gold-003
+  intent: edi_docs_needed
+  prompt: "Which EDI documents are referenced in the punchout flow?"
+  expected:
+    citations_required: true
+    output_contains: ["850", "810"]
+    tool_call: "none"
+- id: gold-004
+  intent: approval_routing_help
+  prompt: "How does approval routing work in the portal?"
+  expected:
+    citations_required: true
+    output_contains: ["configurable rules", "dashboards"]
+    tool_call: "none"
+- id: gold-005
+  intent: approval_routing_help
+  prompt: "What custom data can I capture at checkout to drive approvals?"
+  expected:
+    citations_required: true
+    output_contains: ["cost center", "GL", "approval"]
+    tool_call: "none"
+- id: gold-006
+  intent: invoice_payment_flow
+  prompt: "How do I pay an invoice online as a guest?"
+  expected:
+    citations_required: true
+    output_contains: ["guest", "ACH", "debit", "PNC"]
+    tool_call: "none"
+- id: gold-007
+  intent: renewals_hub_overview
+  prompt: "What is Renewals Hub and how do I request a renewal quote?"
+  expected:
+    citations_required: true
+    output_contains: ["renewal quote", "notifications"]
+    tool_call: "none"
+- id: gold-008
+  intent: integration_path_select
+  prompt: "We operate in ServiceNow. Can we order from ServiceNow and track status there?"
+  expected:
+    citations_required: true
+    output_contains: ["Service Bridge", "order status", "tracking"]
+    tool_call: "none"
+- id: gold-009
+  intent: integration_path_select
+  prompt: "What integration formats do you support?"
+  expected:
+    citations_required: true
+    output_contains: ["cXML", "EDI", "OCI", "xCBL", "API"]
+    tool_call: "none"
+- id: gold-010
+  intent: integration_path_select
+  prompt: "How long does implementation take for a new client?"
+  expected:
+    citations_required: true
+    output_contains: ["weeks", "implementation"]
+    tool_call: "none"

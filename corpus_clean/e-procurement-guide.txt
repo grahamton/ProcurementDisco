@@ -1,0 +1,1555 @@
+  
+
+
+ 
+2                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+CONTENT S 
+Short Overview  ................................ ................................ ................................ ................................ .......................  4 
+Long Overview  ................................ ................................ ................................ ................................ ........................  4 
+Tools  ………………………………………………………………………………………………………………..5 
+Free Online Training  ................................ ................................ ................................ ................................ .. 5 
+Client Management System  ................................ ................................ ................................ ......................  6 
+Guided Purchasing  ................................ ................................ ................................ ................................ .... 6 
+Software License Agreements  ................................ ................................ ................................ ...................  6 
+Approval Routing  ................................ ................................ ................................ ................................ ....... 7 
+Order Process:  ................................ ................................ ................................ ................................ ...........  8 
+Integration  ………………………………………………………………………………………………………….8 
+Client Specific Bundling/Product Conditioning  ................................ ................................ ........................  11 
+Reporting Capabilities  ................................ ................................ ................................ .............................  12 
+Inventory Reports  ................................ ................................ ................................ ................................ .... 14 
+Data Security  ................................ ................................ ................................ ................................ ...........  14 
+On-Demand Learning  ................................ ................................ ................................ ..............................  14 
+Release Notes  ................................ ................................ ................................ ................................ .........  15 
+Images  …………………………………………………………………………………………………………….15 
+B2B Implementation  ................................ ................................ ................................ ................................  24 
+Service Bridge  ................................ ................................ ................................ ................................ .........  25 
+ServiceNow  25 
+Product Ordering via Service Bridge  ................................ ................................ ................................ ....... 26 
+Optimized procurement through Service Bridge  ................................ ................................ .....................  27 
+Renewals  …………………………………………………………………………………………………………27 
+Features of Renewals Hub  ................................ ................................ ................................ ......................  27 
+Online Payments  ................................ ................................ ................................ ................................ ..... 28 
+Paying with your Insight.com account  ................................ ................................ ................................ ..... 29 
+Paying as a Guest  ................................ ................................ ................................ ................................ ... 30 
+Adobe VIP Marketplace Product Features  ................................ ................................ ..............................  30 
+Microsoft CSP Product Features on CCX  ................................ ................................ ...............................  33 
+Frequently Asked Questions — FAQs ................................ ................................ ................................ ..... 36 
+Real-time Reporting of Equipment Ordering, Shipment Tracking, and Delivery  ................................ ..... 36 
+Advanced Shipment Notifications (ASN)  ................................ ................................ ................................ . 37 
+Client Base  ……………………………………………………………………………………………………….39 
+Duplicate Orders/Validation  ................................ ................................ ................................ .....................  40 
+Global Capabilities  ................................ ................................ ................................ ................................ ... 40 
+Governance  ................................ ................................ ................................ ................................ .............  40 
+Insight Cloud Care  ................................ ................................ ................................ ................................ ... 41 
+Integration with ServiceNow, Coupa, and Other Platforms  ................................ ................................ ..... 41 
+
+ 
+3                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Inventory Analysis and Replenishing Stock  ................................ ................................ ............................  42 
+Level of Detail  ................................ ................................ ................................ ................................ ..........  44 
+Maintenance/Upgrades  ................................ ................................ ................................ ...........................  46 
+Multiple Portals at State Level  ................................ ................................ ................................ .................  47 
+New Vendors  ................................ ................................ ................................ ................................ ...........  47 
+New Users  ………………………………………………………………………………………………………..48 
+Creating and Assigning User Roles and Permissions  ................................ ................................ .............  48 
+Productivity Improvements  ................................ ................................ ................................ ......................  49 
+Securit y …………………………………………………………………………………………………………...50 
+Supported Browsers  ................................ ................................ ................................ ................................  50 
+Timeline  ………………………………………………………………………………………………………….. 51 
+Case Studies  ................................ ................................ ................................ ................................ ........................  52 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+4                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Short Overview  
+Insight recommends our complimentary , fully customizable e -procurement platform, insight .com , to make your 
+buying process easier, more efficient , and data -driven. Using insight.com  provides  your buyers with near real -time 
+access to product information, availability , and custom pricing. By integrating various systems, you’re taking the 
+complexity out of your online procurement, reducing purchasing time , and increasing  order accuracy.  
+Insight.com  will provide additional benefits, including:  
+• Procurement Integration.  Insight can work with you to integrate our catalog systems. Our procurement 
+integration services can integrate third -party purchasing systems with our system if your system supports 
+standard integration methods such as cXML, API, EDI, etc. We have experien ce integrating with leading e -
+procurement and business processes solution providers, such as ServiceNow, Ariba, Coupa, Oracle, 
+PeopleSoft, and SAP through EDI, OCI, xCBL , and cXML.   
+• Smarter Reporting . With insight.com , you have a complete view of your procurement activities. We offer a 
+wide variety of  standard  reports, such as manufacturer history and overall sales history, plus the ability to 
+create custom reports ranging from high -level performance to line -item trends. <<Company Short Name>>  
+will also gain valuable insights into the lifecycles of your IT assets, including software. The Enterprise License 
+Dashboard helps you see your license entitlements and compliance position, where as the Renewals and 
+Warranty Manager provides enterprise -wide visibility into your assets and maintenance contracts.  
+• Custom Pricing.  Once your custom -built insight.com  portal has been created by an e -procurement 
+specialist, they will work with <<Client Executive or Manager>>  to ensure product pricing is accurate.  
+• Company Standards . <<Company Short Name>>  can set company standards through insight.com  to 
+improve speed, efficiency , and accuracy during the procurement process. This can take the form of a pre -
+approved set of products or a list of the most  frequently purchased items. Once company standards are 
+created, users can locate the items they need (including compatible accessories) on a single page.  
+• Automated Approval Routing.  Insight.com  employs automated approval routing, eliminating manual 
+oversight. This feature provides highly configurable rules so you can decide who is sent purchasing 
+approvals based on a chain  of command, currency value tiers , and more. Upon purchase, an order is sent 
+to the right approver automatically and  is immediately added to the approvals dashboard. Approvers can 
+easily see the order being requested, who requested it , and how long it’s been waiting. Approvers can quickly 
+mark the order as approved, under review  or denied. Customized email notifications can also be sent to 
+remind approvers of pending tasks. Meanwhile, requestors have a similar dashboard that provides real -time 
+status updates.  
+• Data Security.  Insight’s procurement platform provides data security for our clients and partners through an 
+iPaaS cloud integration  platform .  
+ 
+Long Overview  
+Insight’s complimentary e -procurement platform  available through insight.com  is fully customizable based on your 
+company’s needs . Insight.com  can help you control and simplify procurement by aligning with your business 
+processes.  
+Insight.com ’s tools can help you control IT at the speed of business  — in one easy -to-use platform that consolidates 
+every application you use, so you can manage your IT lifecycle, from purchasing to renewal. Our online tools will 
+
+ 
+5                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+help you maintain purchasing standards, streamline analysis , and reconciliation, and shorten the time from dock to 
+desk by integrating procurement and configuration through our ISO 9001:2015 Certified lab.  
+Proposal Team Note: Include this paragraph if SLED/Healthcare  
+We also support verticals such as Federal, State and Local Government , and healthcare, facilitating pricing , and 
+purchasing through our top contract relationships. Our resource center of continually updated content helps you 
+stay current and connected with technology news, product information , and key solutions designed to help support 
+your IT portfolio needs.  
+ 
+Tools  
+Managing your entire IT lifecycle can be challenging, but it doesn’t have to be. Our team of Insight specialists will 
+help you seamlessly integrate e -procurement solutions so you can get more done, faster.  
+ 
+Insight .com  includes efficient shopping tools to help you find the right products:  
+• Shop by brand, keyword or company standards lists 
+• Custom catalogs and custom pricing  
+• Software License Agreements incorporated in your catalog  
+• Reduce incorrect purchases and returns with guided purchasing  
+• Streamline buying and contain costs through our customized checkout  
+• Specify carrier, payment, billing , and shipping options for buyers  
+• Capture SmartTracker custom data at checkout  
+• Automate order approvals with our flexible approval routing  
+ 
+Our solution is flexible and highly configurable. You can create standard lists for frequently purchased items, or to 
+ensure the right combination of hardware and software are purchased. By customizing bundle and product 
+descriptions on your standards list s to terms that are familiar to everyone, you can streamline support calls and 
+returns.  
+ 
+Free Online Training  
+Learn about our online portal  — insight.com  — on the following website  https://www.insight.com/en_US/content -
+and-resources/knowledge -base/myinsight -faqs/e -commerce -guides/myinsight -procurement -platform.html .Visit 
+insight.com to set up a free account . After you have created your account, you can access free training and 
+information about the general use of our online tools, our products and licensing programs. By visiting 
+https://www.insight.com/en_US/what -we-do/services/procurement -services.html , you can find  training that includ es 
+such topics as approval workflows, dashboards, order tracking , and reporting; software asset management and 
+renewals and warranty management.  
+ 
+
+ 
+6                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Client Management System  
+Insight utilizes SAP as the internal ERP system 
+for managing client account information. SAP 
+also supports various order entry and inventory 
+control functions.  
+Guided Purchasing  
+Insight .com  enables you to create a pool of 
+options for your employees and then walks them 
+through the appropriate complementary products 
+and services while maintaining control and 
+standards.  
+• Guides buyers  
+• Company standards drive efficiency  
+• Frequently purchased items  
+• Custom bundles of software, 
+hardware & services  
+• Customizable descriptions  
+ 
+By leveraging Insight’s vast catalog of products , our e -commerce portal ( insight.com ), and  online tools, you can 
+confidently extend purchasing within your organization while maintaining your standards. By creating multiple 
+experiences of catalogs, you can easily assign buyers to the right products and experiences and  then leverage 
+approval routing that aligns with your business processes.  
+• Your catalog. Your  pricing. Your  products.  
+• Create a standards list of pre -approved products your buyers can see and purchase or requisition  
+• Provide permission and access to the right people and the right products safely with approval routing.  
+• Extend purchasing throughout your organization and maintain standards  
+ 
+Software License Agreements  
+We will integrate your software license agreements into your catalog so you can quickly identify and track your 
+contractual license agreements. This provides visibility into contract expiration dates, product levels, and the ability 
+to easily browse and shop for  products within your contract. In addition, insight.com  leverages the contract 
+information to default on the best price solution.  
+• View, shop and browse products under each license agreement  
+• Pricing defaults to best price  
+• Set defaults to avoid off -contract purchasing  
+ 
+Custom data can be captured at the order level, helping facilitate order tracking and reconciliation. You can set the 
+field requirements to validate data format and define fields to help eliminate order placement with insufficient internal 
+data.  
+
+
+ 
+7                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+• Cost Center, Department and General Ledger (GL) codes  
+• Use custom data to establish Approval paths  
+• Define required/optional data format  
+• Define shipping, billing , and payment options for all buyers to contain costs  
+ 
+Approval Routing  
+At Insight, we make it easy and efficient to purchase IT products online. Our free self -management tools simplify 
+technology purchasing, saving you time and money.  
+Our automated approval routing helps you eliminate manual oversight without sacrificing control. It offers a simple 
+way to manage, monitor and keep your IT procurement processes moving forward. Buyers simply find the right 
+products to purchase, and approva l routing takes care of the rest.  
+Automated approval routing provides end -to-end IT purchasing approval workflow management. It replaces manual 
+requisition processes with a flexible, automated solution that reduces approval cycles, helps ensure policy 
+compliance and eliminates unapproved p roduct purchases.  
+• Speed the entire ordering process.  
+• Take the guesswork out of order routing & approval.  
+• Enforce purchasing standards and reduce unauthorized purchases.  
+• Get real -time order status, approval logging & alert notifications.  
+ 
+insight.com  Automated Approval Routing Benefits  
+Highly configurable rules  Use simple or multi -tier approval rules based on any combination of chain 
+of command,  products selected  as an option,  currency value tiers or wild 
+card rules (internal dept. code or cost center).  
+Real -time approval status  The requisition history page displays orders awaiting approval, and 
+requestors only see their requisitions, eliminating unnecessary phone calls 
+and emails about status.  
+Customizable schedule for 
+email reminder notifications  Send email notifications on all actions concerning a requisition, or send an 
+email only on the final action, when the order is fully approved or denied. 
+Automatically notify approvers that an action is still pending.  
+Snapshot of requisition 
+status  See all your requisitions, the days it took to approve or deny, plus a view of 
+your automated approval processes, requesters and approvers.  
+OR 
+Proposal Team: You can use the bulleted list below for Excel/portal responses . 
+ 
+ 
+
+ 
+8                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Insight .com  automated approval routing benefits include:  
+• Highly configurable rules : 
+o Use simple or multitier approval rules based on any combination of chain of command, currency 
+value tiers or wild card rules (internal dept. code or cost center)  
+• Real -time approval status : 
+o The requisition history page displays orders awaiting approval, and requestors only see their 
+requisitions, eliminating unnecessary phone calls and emails about status.  
+• Customizable schedule for email reminder notifications : 
+o Send email notifications on all actions concerning a requisition, or send an email only on the 
+final action, when the order is fully approved or denied. Automatically notify approvers that an 
+action is still pending.  
+• Snapshot of requisition status : 
+o See the requisition status, time stamped updates of approve/deny activities as well as any 
+requisition edits , plus a view of your automated approval processes, requesters , and 
+approvers.  
+• Invoice summary : 
+o Order information by invoice date. The report includes purchase order, order date, shipping 
+info, and invoice total.  
+ 
+Order Process:  
+ 
+Integration  
+Insight is committed to making your e -procurement integration a success. We have a defined approach that includes 
+an assigned project manager to coordinate your integration, ensuring our integrated solution is tailored to your 
+current and future needs and delivered on time . The result is a dynamic system that provides a maximum  return on 
+your investment.  
+• Project managers are experienced in large & small integration projects . 
+• We collaborate with your IT to ensure smooth, cost -effective integration . 
+• We recommend the best  practices to help you maximize efficiency.  
+
+
+ 
+9                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+• Our flexible solutions integrate with all industry -leading applications . 
+ 
+Insight has performed hundreds of e -procurement integrations , generating more than $1 billion in revenue through 
+our solutions. We’ve  completed more than 500 e -procurement integrations.  
+Our solution delivers significant savings when properly integrated with supplier systems. By integrating your online 
+e-procurement catalog, you’ll:  
+• Gain easy access to product info, availability , and custom pricing.  
+• Extend purchasing to end users and control maverick purchases.  
+• Boost productivity to focus human resources on critical tasks.  
+• Shorten the purchase lifecycle, boost order accuracy & reduce returns.  
+• Make reconciliation easier and more efficient.  
+We have experience in  integrating with leading e -procurement solution providers, and we support industry -standard 
+integration formats/methods.  
+ 
+E-procurement Solution Providers Supported  Integration Formats/Methods Supported  
+• Ariba (SAP)  • Perfect Commerce  • EDI  
+• OCI 
+• xCBL   
+• XML • Aquiire ( previously Vinimaya)  • SAP 
+• Coupa  • SAP EBP/OCI EDI  
+• ePlus  • Tradeshift  
+• Global Healthcare Exchange  • Taulia  
+• Oracle iProcurement  • WeScale  
+• PeopleSoft  • Workday  
+OR 
+Proposal Team: You can use the bulleted list below 
+for Excel/portal responses  
+• Ariba  (SAP)  
+• Aquiire (previously Vinimaya)  
+• Coupa  
+• ePlus  
+• Exostar  
+• Global Healthcare Exchange (GHX)  
+• Oracle iProcurement  
+• PeopleSoft  
+• Perfect Commerce  
+• SAP • SAP EBP/OCI EDI  
+• Tungsten  
+• Tradeshift  
+• Taulia  
+• WeScale  
+• Workday  
+Integration methods supported:  
+• EDI 
+• OCI 
+• xCBL 
+• XML 
+ 
+
+ 
+10                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Technology  such as Electronic Data Interchange (EDI) and other industry standards, such as cXML and xCBL, can 
+improve ordering and invoicing accuracy and productivity. Integrating these solutions directly with your system helps 
+eliminate typing, faxing , and rekeying important documents, including purchase orders , and invoices.  
+You can manage and integrate by putting your IT all together.  
+• Requisition creation – punch -out or round -trip catalogs - with purchase order submission  
+• Industry standard Integration Formats/Methods: cXML, XML, OCI, EDI, and xCBL  
+• EDI standards comply with Accredited Standards Committee (ASC) X12  
+• Accept and transmit EDI ANSI X12 versions 3020 through 4010, via OpenText , AS2, HTTP/S, FTP, 
+cXML, or xCBL  
+• Electronic billing  
+• Dedicated e -procurement specialists streamline integration  
+ 
+Our B2B punchout procurement order process is simple:  
+1. Log into your procurement platform on 
+insight.com  
+2. Punchout to your customized catalog  
+3. Add your items to the shopping cart  
+4. Obtain approval for your item s 
+5. An EDI 850 Purchase Order is sent to 
+Insight  
+6. Your order is fulfilled through Insight  
+7. Your product and EDI 810 invoice are 
+received  
+ 
+<<Company Short Name>>  can leverage your 
+catalog and incorporate Insight lab services such as 
+your image, asset tags or Wireless Wide Area 
+Network (WWAN) activation. Since insight.com  
+integrates with our ISO 9001:2015 certified labs, 
+your purchases move through the process and to  the 
+configuration lab, ensuring each device is configured 
+to spec before it’s placed in service, shortening the 
+time from dock to desk as each device arrives ready 
+to use.  
+ 
+ 
+ 
+ 
+
+
+ 
+11                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+<<Company Short Name>>  can include  sustainability  to complete the cycle and centralize your equipment for easy 
+retrieval when employees leave or upgrade. We can wipe the device, re -image and redeploy the device back into 
+service. Service tracking is available online via insight.com  so you always know where your devices are within the 
+process.  
+ 
+ 
+Client Specific Bundling/Product Conditioning  
+Insight regularly develops bundling/product conditioning, such as pre -loading software, for our clients. Insight can 
+mirror an organization’s product bundles/standards while enforcing their standard configuration. insight.com  can be 
+configured to display pre -agreed items, product ranges , and bundles, ensuring that corporate IT standards can be 
+easily enforced.  
+Using our Company Standards feature, Insight builds client -specific bundles or  frequently purchased configurations 
+to include as part of the client catalog. You will have the option to clearly mark SKUs as an approved item. This 
+feature provides the ability to guide users through the decision process of requesting products  and assist users 
+through the purchase process by offering pre -configured bundles created from the client organization’s standard 
+products list.  
+• Custom solution bundles and configurations to ensure standardization  
+• Enforce required product purchasing and minimize deployment time and costs  
+• Allow bundling of hardware, software , and services  
+• Accelerate deployment and minimize user downtime with pre -imaged equipment  
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+12                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Imaged Bundle Example  
+  
+ 
+Reporting Capabilities  
+PROPOSAL PROFESSIONAL  – the “S ample Reports  New” document is available in Qorus at the following link -- 
+Sample Reports NEW.xlsx . 
+Insight has continuously refined our best -in-class reporting capabilities, offering the best reporting available when 
+you need to analyze and understand your IT expenditures.  
+Standard Reports  and Software Summary Reports  
+We provide a wide variety of standard reports that give you real -time access to your purchase history in both 
+summary and detailed report formats.  
+• Detailed reports are available in multiple formats so you can sort data by desired criteria . 
+• Summary reports provide you with consolidated reporting for goods and services provided to your 
+organization enterprise wide.  
+• Reports are available on demand 24/7, or we can email them as needed. Standard reports include:  
+ 
+ 
+
+
+ 
+13                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Report Name  Description  Formats  Global  
+Ad-Hoc Allows client to select & order fields for 
+customization . 
+Option to include custom accounting fields . XLS, CSV  Yes 
+Invoiced Orders   Displays detailed  invoice information by invoice 
+number.  
+Option to include custom accounting fields.  XLS, CSV  Yes 
+Open Order s Report  Orders that have not invoiced sorted by 
+shipping location  
+Option to include custom accounting fields  HTML, PDF, 
+XLS, CSV  No 
+Overall Sales History  Includes detailed order information by account.  
+Option of including Partner Data & custom 
+accounting fields  XLS, CSV  Yes 
+Product Totals by 
+Manufacturer  Summary report by manufacturer name with 
+totals by product. Also has the option of 
+including Partner Data.  HTML, PDF, 
+XLS, CSV  Yes 
+Purchase Summary by 
+Manufacturer  A summary report by manufacturer  HTML, PDF, 
+XLS, CSV  Yes 
+Total Sales by Year 
+and Month  Sales by calendar month . 
+Used to show spending trends over time.  
+Option of including Partner Data.  HTML, PDF, 
+XLS, CSV  Yes 
+Shipping Report  Display shipped orders with quantities, shipped 
+dates with expected delivery dates and 
+received. Additional details from lab orders, 
+locations for deliveries, order , and invoice 
+details.  XLS, CSV  Yes 
+Software License 
+Contract Summary  A summary report of all contractual licenses and 
+maintenance products by manufacturer name, 
+contract number, and point value.  HTML, PDF, 
+XLS, CSV  Yes 
+Software Detail Data  A detailed report of all contractual license 
+purchases.  
+Option to include custom accounting fields 
+including Partner Data . HTML, PDF, 
+XLS, CSV  Yes 
+ 
+ 
+ 
+
+ 
+14                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Customizable Reports  
+Ad-hoc reports can be created online and customized from the information captured at order entry through the 
+website. Our ad -hoc report allows you to select fields and reorder them to create your own custom report.  
+Many reports offer further customization by including your custom data fields (client -defined fields). Client defined 
+fields provide custom tracking and reporting on your software or hardware orders for analysis by any type of criteria.  
+Delivery, Format and Accessibility  
+Our reports have multiple delivery options , various formats, and easily managed access rights.    
+• You can schedule or run real -time standard or ad hoc reports directly from your customizable order 
+management website. Reports can be received through email, (s)ftp or posted to our website for quick 
+and easy access to your purchasing data.  
+• Our reporting formats include: HTML, Excel, CSV , and PDF.  
+• We can provide hierarchical reporting by country, individual operating segment, business unit or 
+subsidiary levels for all purchases made through Insight.  
+• Your web workflow administrators can easily manage access rights to reports by setting authorization 
+and/or restriction levels at the user ID Level.  
+ 
+Inventory Reports  
+Inventory reports can be run for clients that have products  in our warehouses , such as Client Owned Inventory 
+(COI) . These reports are basic CSV and Excel reports . 
+ 
+Data Security  
+Insight’s procurement platform provides data security for our clients and partners through an iPaaS cloud integration 
+platform.  
+iPaaS stands for Integration Platform as a Service.  It is b ased in the cloud  and lets companies connect data, 
+applications, processes , and systems. T he connection provides  the benefits of modern and efficient cloud 
+integration, simplifying the cloud integration process.  
+Your e mployees who need to perform integration tasks require little programming knowledge. iPaaS is a 
+coordinated collection of cloud services that ensures data, applications, services , and processes work together, 
+both within a company and between organizations.  
+ 
+On-Demand  Learning  
+Insight .com  provides real -time and on -demand webinars on industry trends, products , and best practices. Keep 
+relevant by reading whitepapers and case studies that affect your business and stay up to date on the latest topics 
+in IT via key social channels and blogs.  
+Using insight.com ’s dashboards and spotlights functionality, you can post custom content to display to buyers, view 
+Technology Spotlight information and view Insight notifications and information to keep current on upcoming 
+activities.  
+ 
+
+ 
+15                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Release Notes  
+Please refer to our website for release notes: https://help.insight.com/app/products/detail/p/66/~/release -notes . 
+ 
+Images  
+Proposal Professional: The following images can be applied to your bid where appropriate. Please paste into your 
+bid prior to modifying size/crop area.    
+ 
+Company Standards Catalog Creation Example (Category, Product Group, and Product Set)   
+ 
+  
+  
+ 
+ 
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+16                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+ 
+Requisition Example  
+ 
+ 
+
+
+ 
+17                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Requisition Search Example  
+ 
+Account Tools Navigation  
+ 
+View Quote Example  
+ 
+
+
+ 
+18                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Quote History Quick Search  
+ 
+Create Quote Example  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+19                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Item in Cart Example  
+ 
+ 
+Product Detail Page Example  
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+20                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Invoice Details Example  
+ 
+ 
+Invoice History Search Example  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+21                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Order Details Example  
+ 
+Quote History Advanced Search Example  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+22                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Quote History Quick Search Example  
+ 
+Ad-hoc Report  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+23                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Reporting Management Tool Standard Reports Page Example  
+ 
+ 
+Image Bundle Example  
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+24                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+B2B Implementation  
+Timeline  
+• Automation - Two Weeks  
+o Client credentials shared, test website connectivity  
+o PO/Invoice testing  
+• New Client Implementation - Six Weeks  
+o Client credentials shared, test website connectivity  
+o Client site development - client specific products custom catalog, company standards  
+o PO/Invoice testing  
+• New Vendor - Eight Weeks  
+o Insight e -procurement BA gathers vendor requirements  
+o Client credentials shared, test website connectivity  
+o Client site development - client specific products custom catalog, company standards  
+o PO & Invoice testing  
+ 
+               
+ 
+ 
+ 
+ 
+Phases 
+  Client Specific E-procurement Web-
+Portal Timeline  
+  
+
+
+ 
+25                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+ 
+ 
+ 
+Service Bridge  
+Service Bridge  is a ServiceNow capability that has enabled Insight to develop  a purpose -built solution designed to 
+deliver an integrated product ordering experience as well as supporting sustainability requests .  It offers a 
+customized catalog to the Client’s end -user community  as well as  facilitating a comprehensive end -to-end integrated 
+service  delivery medium for Insight device lifecycle offerings.  
+ServiceNow  
+ServiceNow is a platform that centralizes service delivery and simplifies tasks by connecting workflows to provide 
+smooth experience for managing processes.    
+Benefits of Using Service Bridge  
+Service Bridge offers several benefits to streamline your interactions with insight.com:  
+ 
+ 
+ 
+ 
+ 
+ 
+Methodology  
+  
+
+ 
+26                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+ 
+Product Ordering via Service Bridge  
+Insight has developed a product ordering capability, powered by  ServiceNow Service Bridge, that easily extends 
+procurement catalog items  directly into your ServiceNow platform. It automates the procurement  process, 
+eliminating the need to switch between multiple platforms. With  minimal coding required, Service Bridge enhances 
+your existing processes,  providing full visibility into order status and details, all from within your  ServiceNow 
+instance.  
+ 
+
+
+ 
+27                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Optimized procurement through Service Bridge  
+The remote catalog utilizes ServiceNow capabilities to offer clients a direct and efficient way to view and request 
+services, products, and receive information about their requests through the Service Bridge platform . Here's how 
+clients benefit:  
+• Tailored procurement experience:  Clients get a personalized catalog of hardware  and service options 
+that are directly accessible from their ServiceNow instance,  simplifying the ordering process.  
+• Centralized access:  All interactions with Insight are in one place, reducing steps and  making it easy for 
+end users to request what they need.  
+• Direct ordering and fulfillment:  Clients can submit requests directly to Insight,  reducing time spent on 
+manual orders and minimizing response delays.  
+• Remote catalog access:  Clients can review catalog items entitled to them from their  local instance, making 
+it easier to manage their specific entitlements and options.  
+ 
+Renewals  
+The Renewals Hub streamlines the client renewal process with a modern, web -aligned interface. Integrated directly 
+into the web user journey, it empowers clients with self -service capabilities to request, view, and convert renewal 
+quotes, laying the groundw ork for future enhancements and increased client awareness.  
+Features of Renewals Hub  
+The Renewals Hub allows users to request, view, and convert renewals quotes. It provides advance notifications 
+of upcoming renewals, enabling clients to proactively submit quote requests. The platform aims to increase client 
+awareness and self -service of t heir renewals. Key features include:   
+ 
+1. A single, clear overview of every software subscription and warranty nearing its renewal date  — 
+your "single pane of glass," providing comprehensive visibility to improve spend forecasting and eliminate 
+the risk of overlooking upcoming renewals.  
+2. The ability to request a renewal quote directly within the same intuitive interface , saving you time and 
+simplifying your procurement process.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+As shown in the screenshot above , users have visibility to the days remaining until renewal, order and PO 
+numbers, manufacturer, and pricing.  
+
+
+ 
+28                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Online Payments  
+To enhance efficiency and security, the process of paying invoices has been streamlined. Now, you can click a link 
+on your invoice which takes you to a landing page where you can choose two options: log into your Insight account 
+to complete the payment or pay as a guest if you don’t have an account. The  updated system supports various 
+payment methods, including ACH and debit, and allows you to save your payment information and pay multiple 
+invoices at once for a more flexible and convenient experience.  
+Benefits of Online Payments  
+• You can choose to pay with a debit or an ACH transfer.  
+• The system allows you to make short payments by adjusting the dollar amount for an invoice.  
+• It provides  you with  a single sign -on experience if you  are already logged into your insight.com account. This 
+allows you to save payment methods and schedule payments, which is not an option when paying as a guest.  
+• The system offers a payment  history feature, so you can see what you’ve  already paid.  
+• You can apply open credits toward their payments.  
+• It prevents you from accidentally paying an invoice twice because the system recognizes that a payment has 
+already been made.  
+How does it work?  
+After receiving an invoice, you will have access to a link directing you to a landing page where you can choose to 
+log into your account or pay as a guest.  
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+29                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Paying with your Insight.com account  
+Log in to your account allows users to view invoices and order details. The invoice and order details pages include 
+the option to Pay Now.  Once “Pay Now ” is selected, the client is redirected to PNC Payer Express as a new pop -
+up window where the client can access their invoices and payment options.   
+ 
+Important Note on Processing Times  
+Keep in mind that payments may not be immediately reflected in your account. The transcript notes a processing 
+time of 2 -3 business days. For example, if you pay on a Monday, the payment file may be uploaded the next day 
+(Tuesday), and your account will be  updated the day after that (Wednesday).  
+ 
+Benefits of Using Your Insight Account for Payment  
+• Convenience and Efficiency : The process is streamlined. When you click "Pay Now," it takes you directly 
+to the payment portal using a single sign -on, eliminating the need to log in again.  
+• Managed Payments : The system allows you to add and save your payment methods, making future 
+payments quicker.  
+ 
+ 
+ 
+
+
+ 
+30                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Paying as a Guest  
+If Pay as Guest is selected, the client is redirected to the PNC Payer Express site as a new pop -up window where 
+they will enter their account number and zip code to access their payment options.   
+Please note when paying invoices online:  
+• If an Insight employee logs in as the client using the Login As feature the Pay Now button will be 
+disabled.   
+• Access to Pay Now is granted by user, not by account . 
+• The Pay Now button is turned on by default. It can be turned off using roles and permissions on the user’s 
+account.   
+• Payment options are debit and ACH. Credit card is by approval only.   
+• A client who pays as a guest will not have the ability to set up recurring payments.    
+• A client who uses Single Sign On (SSO) will be able to save their account and bank information.   
+• Clients can pay multiple invoices at once on the PNC Payer Express website.   
+ 
+Adobe VIP Marketplace Product Features  
+Product Upload  
+Upload of all Adobe products that are available on the VIP Marketplace platform  with the corresponding partner 
+agreement value (PAV) pricing for the USA site . 
+• 1YC & 3YC products  
+• Adobe Sign consumables  
+• Adobe Stock credit packs  
+• High volume discount support  
+
+
+ 
+31                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+• High value discount support  
+Customer Sync  
+• Upload of VIP Marketplace customers from the SAP enterprise resource planning (ERP) system via the 
+Impex tool  
+• UI/UX based sync tool to synchronize VIP Marketplace customers from the Cloud Blue Connect platform 
+with the associated subscriptions and active products  
+• Sync of customers into the customer experience exchange (CCX) system in a batch mode  
+• Support of large enterprise customers via B2B EDI  
+• Franchisee customer support  
+Search and Navigation  
+• Faceted navigation by Adobe vendor to filter the products by different criteria  
+• VIP Marketplace search by product name to quickly find the desired product  
+• Recommended products by vendor and purchase patterns  
+• VIP Marketplace customer level displayed and calculated on the product description page to 1YC and 
+3YC terms  
+User Access  
+• Pricing and cart access based on the logged in user access credentials to ensure security and privacy . 
+Cart and Checkout  
+• Display of the remaining days in the subscription cycle to help customers plan their renewals  
+• Display of the Adobe VIP level based on the cart calculation to show the customers the best pricing 
+available  
+• Pricing based on the quantity and the Adobe VIP level to reflect the discounts and incentives  
+• Custom pricing override for authorized deals  
+• Cart validation with Adobe for the expected pricing level to ensure accuracy and consistency  
+• Master subscription end dated based pricing pro -ration to calculate the final price based on the remaining 
+days in the subscription cycle  
+• Payment by terms to allow customers to pay by invoice with a specified payment period  
+• Payment by credit card to allow customers to pay by using their credit card details  
+• Subscription status is synced  with Adobe to show the current status of the subscription (active, expired, 
+suspended, etc.) . 
+Billing and Invoicing  
+• Single invoice generation for Adobe products sold through the platform  
+• CCR portal for all cloud invoice view  
+
+ 
+32                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+• Split invoicing by PO  
+• Credit card management  
+• Currency conversion support  
+Manage Subscription  
+• A single master subscription view with all the associated product/orders to provide a comprehensive 
+overview of the customer's subscription  
+• Display of the associated products, licenses, and remaining term days to show the details of the 
+subscription  
+• Subscription Auto renewal toggle to enable or disable the automatic renewal of the subscription  
+• Subscription Auto renewal preferences  
+• Autorenewal sync with Adobe to update the subscription status and the billing information  
+• Ability to increase the associated subscription product quantities to allow customers to add more products 
+to their subscription  
+• Current product  pricing display and pricing during product quantity increase validated with Adobe to show 
+the updated price and the discounts  
+• Set/Manage renewal preferences to allow customers to choose how they want to renew their subscription 
+(manual or automatic)  
+• Line-item level returns to allow customers to return individual products within their subscription  
+• Full order returns to allow customers to return their entire subscription  
+• Transfer/Migrate from VIP to VIP Marketplace to allow customers to switch from the Adobe Value 
+Incentive Plan (VIP) to the VIP Marketplace platform  
+• Back -office interface for internal specialists  to perform on behalf of customers  to provide support and 
+assistance  
+• Storefront interface available for customer to perform click -thru Transfer Order to enable self -service and 
+convenience  
+• Billing and Invoicing are manual for now to allow for flexibility and customization  
+• Renewal preview for understanding of scheduled renewal products and charges  
+• Add new products to renewal  
+ 
+ 
+ 
+ 
+ 
+
+ 
+33                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Microsoft CSP Product Features on CCX  
+CSP Product & Pricing Catalog   
+• Support for Microsoft products that are available on the CSP program with the corresponding pricing and 
+product categorization globally.   
+• Legacy, NCE license based, Azure Plan, Software, Perpetual, Commercial Marketplace*, Insight 
+Managed services *   
+CSP Customer Sync into CCX   
+• Upload of Microsoft CSP customers from the SAP enterprise resource planning (ERP) system   
+• Customer support sync tool to synchronize Microsoft CSP customers from Partner Center platform with 
+the associated subscriptions   
+• Sync of customers into the customer experience exchange (CCX) system in a batch mode   
+Managing and Authorizing Users   
+• Secure access for provisioning, customer pricing, and subscription management based on the user's 
+login credentials.   
+• Ability to switch between different Microsoft sold-to's and or tenants as a single administrator.   
+• SSO compatibility with Insight.com   
+• Reseller relationship approval   
+• Site and product specific terms and conditions signing and tracking.   
+• Microsoft Customer agreement acceptance   
+• Granular Admin Access Privileges (GDAP creation and verification with each login)   
+• Reseller Administrator Portal for resellers to manage indirect customers and custom catalogs  
+• CCX Administrator account creation for direct and indirect customers   
+• Back -office interface for internal specialists  to assist and support customers (ASM)   
+Legacy to NCE Migration   
+• Customer driven sync tool to migrate Legacy subscriptions to NCE.   
+• Legacy to NCE product counterpart displayed on legacy subscriptions  
+• Legacy to NCE migrations in large batches   
+• Support for legacy subscriptions alongside NCE subscriptions   
+Search & Navigation   
+• Faceted search and navigation to filter products by different criteria   
+• Search by product name to quickly find the desired product   
+• Product segment and product category display   
+
+ 
+34                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+• Microsoft product promotion display   
+• End of Sale product restrictions   
+Cart & Checkout   
+• Microsoft promotion validation and pricing   
+• Pricing based on the quantity and the Microsoft active promotions to reflect the discounts and incentives   
+• Cart validation with Microsoft to ensure provisioning success   
+• End date alignment with existing subscriptions   
+• Insight custom pricing over -ride in cart   
+• Payment by terms to allow customers to pay by invoice with a specified payment period.   
+• Payment by credit card allows  customers to pay by using their credit card details.   
+• Immediate provisioning of License and Consumption based subscription with Microsoft   
+• Subscription status synchronized with Microsoft to show the status of the subscription (active, expired, 
+suspended, etc.)   
+Manage subscription   
+• Display of the associated products, licenses, and term cycle to show the details of each subscription   
+• Subscription listings export to CSV   
+• Subscription Auto renewal toggle to enable or disable the automatic renewal of the subscription   
+• Autorenewal sync with Microsoft to update the subscription status and the billing information   
+• Ability to increase the associated subscription product quantities to allow customers to add more products 
+to their subscription   
+• Ability to upgrade into a new subscription or existing subscription immediately with pricing displayed   
+• Current product pricing display and pricing during product quantity increase validated with Microsoft to 
+show the updated price and the discounts   
+• Set/Manage renewal preferences (quantity, term & billing frequency, upgrade, end date alignment) to 
+allow customers to choose how they want to renew their subscription.   
+• Quantity returns to allow customers to return individual products within their subscription   
+• Subscription cancellation to allow customers to return their entire subscription   
+• Azure Plan billing and invoice payment options that allow customers to split invoices based on 
+entitlements   
+Billing & Invoicing   
+• Direct and Reseller reconciliation file-based  billing to CSP customers for the NCE program across their 
+NCE License based & consumption -based  subscription   
+• Single invoice generation for CSP products sold through the platform   
+
+ 
+35                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+• CCR portal for all cloud invoice view   
+• Invoice PDF downloads for customers on CCX   
+• Payment status displayed   
+• Credi card management   
+Reporting   
+• Billable items report detailing each transaction across a customer’s  subscription with excel file download 
+capability   
+• Azure consumption reports with invoiced transaction matching   
+• Reseller end customer billable item and azure consumption reporting   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+36                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Frequently Asked Questions  — FAQs   
+Real -time Reporting of Equipment Ordering, Shipment Tracking, and Delivery  
+Describe whether you can provide email notice and reporting  when events occur. Please describe 
+the standard notification process and if customization to the process is possible. When are 
+notifications delivered to the end user and made available to Client?  
+✓ Insight Response  
+Insight’s online purchasing portal displays an order confirmation screen after placing the order.  The end user or 
+user account that placed the order will also receive the following via email:  
+• A copy of the notification confirming the web order has been received  
+• Advanced Shipment Notification (ASN) when a product from the order ships.  
+ 
+What ability do you have to provide the end user with tracking details and document the exact 
+details in ServiceNow for Client visibility?  
+✓ Insight Response  
+The shipment tracking details can be integrated into the configuration management database (CMDB).  
+ 
+Describe your current ability to provide reporting on shipping communications sent to end 
+user/requestor and their manager. Are you able to deliver notifications to multiple parties for the 
+same event?  
+✓ Insight Response  
+Yes, for online orders, clients will receive the Advanced Shipment Notification (ASN) by default. This setting can 
+be turned off if desired. An additional email can be added at the time of order placement to also receive the ASN. 
+This feature is unique to Insight’s ASN tool.  
+ 
+Are you able to provide reporting that shows whether equipment is eligible for refurbish versus 
+disposal? How do you distinguish between the two when reporting? Client has a set of requirements 
+that would determine the action.  
+ For example: Devices returned after refresh are disposed of and for break fix and offboarding the criteria 
+would be based on age and device condition parameters.  
+✓ Insight Response  
+As part of our disposal service, Insight can provide a Settlement Summary Report detailing which devices are 
+redeployed, scrapped or sold. Upon further scoping, if you were to utilize Insight’s FLEX program, we would be 
+able to dispose or refurbish a devic e back into your end -user pool or utilize the device for a break -fix event.  
+
+
+ 
+37                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+ 
+What is your current ability to report on shipping timelines, based on the shipping type that is 
+selected?  
+✓ Insight Response  
+Our standard shipping report includes shipped orders with quantities, shipped  dates with expected delivery dates 
+and dates received. Additional details from lab orders, locations for deliveries and order and invoice details can be 
+included as well.  
+ 
+Describe your reporting capabilities for returned equipment versus outstanding returns.   
+ 
+✓ Insight Response  
+Insight tracks returned equipment and outstanding returns. The information can be pulled into a report.  
+ 
+Advanced Shipment Notifications (ASN)  
+ 
+How do you notify the client when an order is shipped?  
+ 
+✓ Insight Response  
+Insight’s web purchasing portal displays an order confirmation screen after the order has been placed.  The end 
+user or user account that placed the order will also receive the following via email:  
+• A copy of the notification confirming the web order has been received  
+• Advanced Shipment Notification (ASN) when product from the order ships. Below is an example of the 
+Advanced Ship Notification that the client/buyer receives  
+ 
+Features and Benefits  
+• For online orders, clients will receive the ASN by default. This setting can be turned off if desired.  
+
+
+ 
+38                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+• An additional email can be added at order placement to also receive the ASN. This feature is unique 
+to Insight’s ASN tool.  
+• Insight’s ASN is available via hard copy, verbal, and/or web -based purchasing.  
+• ASNs are also available for non -web orders placed through Insight’s ordering system by your Insight 
+Account Team. The ASN includes the following information:  
+o product ordered  
+o quantity  
+o bill-to/ship -to addresses  
+o serial number (if applicable)  
+o shipping tracking number for proof of delivery,  
+o other client purchase order details captured at time of order entry  
+The screenshot below depicts where on the Shipping Options window users can enter an additional email.  
+ 
+• After an order has been placed, end users with appropriate permissions can add an ASN for future 
+shipments from that order. The screenshot below highlights this feature.  
+ 
+
+
+ 
+39                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+ 
+What information is included in the order shipment notification?  
+ 
+✓ Insight Response  
+Advanced Shipment Notifications (ASN) includes  product order, quantity, bill -to/ship -to addresses, serial number 
+(if applicable), shipping tracking number, and purchase order details.  
+ 
+Describe your current process for providing delivery notifications and updates to users.   
+ 
+✓ Insight Response  
+The person who places the order will receive notifications at the order or quote level. We can also set up auto 
+shipment notifications to route to a specific group (e.g., procurement), so they can track and search orders.  
+ 
+Can I track orders that were not placed on insight.com?  
+ 
+✓ Insight Response  
+Yes, you can track any and all  orders for your organization provided you have the necessary permissions enabled. 
+You can also track orders without being logged in if you provide two pieces of information:  
+ 
+ 
+Client Base  
+Who are your current B2B clients? Do you currently handle subcontract work directly with any of 
+your competitors?  
+✓ Insight Response  
+Insight has numerous B2B technology clients; however, we cannot disclose a listing of our specific clients due to 
+confidentiality agreements. Your confidential  
+ 
+
+
+ 
+40                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Duplicate Orders/Validation  
+Can insight.com validate if a user has placed an order for an item in the past, preventing them from 
+ordering duplicate items over a specified time period?  
+✓ Insight Response  
+Users can look up previous purchase history, which is located insight.com.  
+ 
+Global Capabilities  
+Proposal Professional: Please see more info in the Global Content document in Qorus (Global Library)  
+We want to create a digital catalog of standard solutions available for purchase. Please outline 
+your organization’s global capability to create a digital online catalog of solutions.  
+✓ Insight Response  
+Insight will work closely with you to address your current and ongoing needs from a global perspective. This 
+includes assessing your goals around catalog standards, as well as online e -procurement platform functionality 
+and access, country by country. Insi ght’s e -procurement platform on insight.com  can serve as a centralized global 
+platform and, if desired, with pricing reflected in local currency. Designed to support your procurement needs 
+worldwide, our customizable website maintains the same look and fee l for each local market. Insight’s global 
+platform is available to our enterprise clients at no additional cost.  
+While VAT and uplift charges will vary, the global platform can also provide a close estimate at the time of each 
+quote.  
+ 
+Governance  
+Please confirm that you be able to implement a governance process for individual market catalogs 
+and approved product lists that defines the addition of new products with the alignment  of local 
+Market teams  
+✓ Insight Response  
+Confirmed. Insight’s customizable web portal is designed to support your procurement options worldwide, aligned 
+with your local market teams. Customized catalogs and bundles ensure that content is limited based on your 
+products to simplify procurement. Fea tures help you centralize software procurement, while giving individual 
+departments or affiliates the flexibility they need. With client -defined fields based on your organization’s  business 
+rules, your insight.com e -procurement platform will tailor the che ckout process to streamline buying and contain 
+costs.  
+ 
+ 
+
+
+ 
+41                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Insight Cloud Care  
+See the link for FAQs regarding the Cloud Management System: https://www.insight.com/en_US/content -and-
+resources/knowledge -base/myinsight -faqs/cloud -management -platform.html  
+ 
+Integration with ServiceNow, Coupa , and Other Platforms  
+Do you integrate with ServiceNow?  
+ 
+✓ Insight Response  
+Insight supports integration to ServiceNow with four API’s (Application Programming Interfaces) - Order 
+Placement, Order Status, Invoice, and Track. For catalog support, we provide catalog content via flat file that 
+clients can load into their ServiceNow s ystem.  
+We also support other mechanisms of data transfer such as EDI, cXML, and flat files through SFTP.  
+Insight also has experience integrating with leading e -procurement and business processes solutions (SAP, 
+Ariba, Clarus, Coupa, Ketera, Oracle and more). We can also work with clients to support additional and 
+proprietary environments. Industry -standard in tegration Formats/Methods Supported include cXML, XML, OCI, 
+EDI, and xCBL.  
+Our EDI offering supports the standards developed and maintained by the Accredited Standards Committee 
+(ASC) X12. These standards work across industry and company boundaries. We accept and transmit EDI ANSI 
+X12 versions 3020 through 5010, via OpenText, AS2 , HTTP/S, FTP, cXML or xCBL.  
+ 
+Which applications and software are you able to fully integrate with today without custom work?  
+✓ Insight Response  
+Insight has several integration offerings in support of our Services Offerings. Service Connector and Service 
+Bridge are built for ServiceNow -to-ServiceNow integrations. We also offer API integration options to our clients 
+for non -ServiceNow platforms. API  integrations require our clients to build the integration on their side to connect 
+to our ServiceNow platform, where the Service Connector and Service Bridge options are considered ‘plugins’.  
+ 
+Describe the process to integrate with ServiceNow directly?  
+✓ Insight Response  
+Insight supports integration with ServiceNow with four APIs (Application Programming Interfaces): Order 
+Placement, Order Status, Invoice, and Track. For catalog support, we provide catalog content via a flat file that 
+clients can load into their ServiceNow  system.  
+As an example, Insight’s Service Connector is available on the ServiceNow store. We work directly with our 
+clients to assist with establishing the integration as well as business -use case testing related to the Service (or 
+Services) that the client is enro lled in such as Managed Endpoint or perhaps Managed Cloud, which are two of 
+the many services Insight offers.  For details about the ServiceNow store offering please see the following: 
+Insight's Service Connector on the ServiceNow Store at the following li nk: 
+https://store.servicenow.com/sn_appstore_store.do#!/store/application/56753d7e1b42a5102b530d0cf94bcb43 . 
+
+
+ 
+42                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+ 
+Describe your current ability to integrate with Coupa for billing purposes. Are you integrating with 
+their system today for other clients?  
+✓ Insight Response  
+Insight has experience integrating with leading e -procurement solution providers, such as Coupa, and we support 
+industry -standard integration formats/methods.  
+ 
+Is your company capable of providing blanket POs versus one -off POs?   
+✓ Insight Response  
+For reporting purposes, we recommend placing individual Purchase Orders.  
+ 
+Describe your ability to integrate with Coupa to manage restock requests and approvals within 
+the system directly.   
+✓ Insight Response  
+Through further discussion and discovery, Insight will work with you to determine the best way to set up 
+integration with Coupa, ServiceNow, and insight.com.  
+ 
+Does your platform integrate with a wide variety of local purchasing systems and is it 
+customizable?  
+✓ Insight Response  
+Insight’s global operational centers accept local currencies, and our systems are designed to accommodate the 
+unique requirements of multi -currency pricing and invoicing. We will establish multiple “bill -to” numbers for your 
+organization so that each divis ion or department is accountable for its own purchases. Our global reporting, 
+network of Alliance Partners, and our experience with other global clients eliminate many of the operational 
+complexities and help create maximum cost -saving efficiencies with lo cal support.  
+ 
+ 
+Inventory Analysis and Replenishing Stock  
+How do you currently manage restock approvals?  Client prefers these be managed within the 
+system so the process can be streamlined.  
+✓ Insight Response  
+With Insight's FLEX solution, we can build in PM tools to allow for our teams to run reporting and look at use 
+cases to help build quarterly and annual forecast based on refresh needs. We can also build minimum thresholds 
+into the procurement portal. In ge neral, we would be leverage historical forecasts, seasonality, current employee 
+turnover rates and changes in market with regards to supply chain constraints to make suggestions on forecasts.  
+
+
+ 
+43                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+ 
+Describe your ability for Client to be made aware of upcoming low stock levels and quickly 
+decide/approve whether to restock based on internal forecasting.   
+✓ Insight Response  
+As part of our internal inventory control procedures, we offer quarterly product counting and onsite client inventory 
+verification. We can provide inventory reports and you can also set an alert in the procurement portal to alert to 
+low stock.  
+ 
+Describe the minimum order quantity that must be satisfied at any given time.  
+✓ Insight Response  
+Insight does not have a minimum for hardware purchases, but we do recommend a percentage of inventory to 
+be held for new requests. For Insight services, such as FLEX, there is a 1,000 device -minimum under lifecycle 
+management.  
+ 
+The Client requires PC models to be stocked and available for delivery. What is your company's 
+threshold and what volume is ordered when restocking occurs?  
+✓ Insight Response  
+You set the threshold based on your annual forecast using refresh data, employee turnover, and new hire activity. 
+No minimum device quantity is required for inventory.  
+ 
+How much lead time is required to resupply low and depleted stock?  
+✓ Insight Response  
+Lead times for hardware purchases vary and are based on the manufacturer and current supply chain constraints.  
+ 
+What volume of equipment is maintained in the current stock to support break fix tickets within 
+24hrs?  
+✓ Insight Response  
+Insight generally recommends that clients maintain 3 to 5% of their overall fleet for seed -stock units to cover 
+advanced exchange sustainability events.  
+ 
+ 
+ 
+
+
+ 
+44                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+ 
+At what volume is equipment maintained? Dayforce requires a minimal amount of local 
+equipment to be available 24x7 to support break fix tickets?  
+✓ Insight Response  
+Insight’s clients set the seed -stock inventory levels to support their needs. Our advanced exchange solution ships 
+within 24 hours in most cases.  
+ 
+ 
+Level of Detail  
+What level of detail do you present for the product SKUs on the Software catalog/portal? (SKU 
+details, Product description, Licensing Option, Licensing rules, etc.?)  
+✓ Insight Response  
+Insight.com offers product details as well as contract details that outline the terms of the contract and pricing 
+levels.  
+At the top of the page, you will find a snapshot of the product that includes the product image, full product name, 
+publisher part number, your price, licensing overview, and more.  
+ 
+Overview: Click on the Overview tab to locate detailed product description, publisher marketing information, 
+product Q&A, and more. This section can be more detailed depending on the feed received.  
+
+
+ 
+45                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+ 
+Specifications: Click on Specifications to locate detailed licensing information like license type, compatible 
+platforms, languages, license quantity, licensing program, and more.  
+ 
+Licensing Info: Click Licensing Info to view licensing information specific to the client like enrollment info, dates, 
+and different licensing levels.  
+ 
+Based on user permissions, insight.com will offer “compare similar” and “Insight suggests” options.  
+ 
+
+
+ 
+46                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+When you have a software contract with Insight, you can purchase software via that contract and 
+our website will automatically prorate the pricing based on what duration is left on the contract.  
+✓ Insight Response  
+Access to the licensing contracts can also be controlled on a user to user basis. Adobe authorized users can log 
+in and view all your contracts and purchase off them:  
+ 
+ 
+Maintenance/Upgrades  
+What is your catalog uptime metric?  
+ 
+✓ Insight Response  
+Insight maintains a website availability SLA of 98.5% uptime as we reserve the right to perform routine 
+maintenance and upgrades, equating to approximately 1.5% downtime. Insight proactively notifies our clients of 
+a scheduled updates outage. We post maint enance schedules on our website under your service site availability 
+header. Insight does not schedule maintenance during regular Monday through Friday business hours. Updates 
+are usually performed during late night hours.  
+ 
+ 
+
+
+ 
+47                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Multiple Portals at State Level  
+SVAR shall Develop and Maintain a Portal. Describe the portal to be established for a state. 
+Address that portal’s functionalities or special features. Address at a minimum:  
+• Home page appearance and information  
+• Reseller primary contacts by state  
+• Links to Master Agreement and Participating Addendum  
+• Display of Reseller’s % mark(down/up) for all categories  
+• How website is monitored, kept current and accurate  
+✓ Insight Response  
+Insight confirms that we can fulfil all the requirements  listed above.  
+• Appearance & Information. Insight’s web portal is customizable and can be updated as necessary. 
+It does not require log-in access.  
+• Primary contacts by State; links to Master Agreement & Participating Addendum. Insight can 
+customize the web portal for each State. Information can include contact information for Insight Sales 
+Representatives, links to the Main Contract and State Particip ating Addendum, contract information, 
+and more. This information is available on the landing pages without the need to login.  
+• Monitoring. The Insight -hosted web ordering tool offers 24x7x365 availability except for routine 
+maintenance and upgrades. Insight’s e -commerce team continuously collaborates with sales to 
+ensure content/customizations are updated per client requirements. The team also provides on -
+going support once the client’s portal is live.  
+o Scheduled downtime occurs on  the second Saturday of each month, except for December 
+in which there is no downtime.  
+o Quarterly maintenance is on  the 3rd Saturday of each quarter.  
+• Display % mark(down/up). Insight can develop documentation showing the markup/discount off 
+MSRP for all categories as part of our RFP Insight Response.  
+ 
+ 
+New Vendors  
+Can Insight facilitate a new vendor at a client’s request? What is the process to on -board a new 
+vendor to Insight?  
+✓ Insight Response  
+Insight can add a new vendor request to our system.  
+First, we must confirm the following with the publisher:  
+• Do they use an e -procurement partner like Fastspring, Bluesnap, 2Checkout, Avangate, etc. If yes, 
+a ticket is submitted to the Insight parts team (to create quotes and orders).  
+
+
+ 
+48                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+• Does the publisher work with any distributors Insight has an established relationship with? If yes, we 
+would contact the distributor to request pricing.  
+If neither of the above applies, we start a new vendor set up via the process below:  
+1. Insight emails the publisher terms and a New Vendor setup form.  
+2. Publisher agrees to Insight terms and returns requested documents and pricing.  
+3. After a quote is received from the publisher, Insight submits a ticket to our new vendor setup team to get 
+the set up in our system.  
+ 
+ 
+New Users  
+How do I add an insight.com account user?  
+ 
+✓ Insight Response  
+Reach out to your Insight sales representative or call 1 -800-INSIGHT to add a new user to your insight.com 
+account. You’ll need the user’s name, email, phone number, and designation to begin the process.  We can also 
+grant admin permissions, allowing clients to add their own users directly.  
+ 
+ 
+Creating and Assigning User Roles and Permissions  
+Proposal Team Note: See additional information and screenshots here:   
+https://www.insight.com/en_US/content -and-resources/knowledge -base/myinsight -faqs/e -commerce -
+guides/creating -and-assigning -user-roles -and-permissions.html  
+Insight.com supports user roles and permissions that allow administrators to customize the procurement 
+experience for individual users. When setting user roles, administrators can choose from a list of preset options 
+or from numerous permissions.  
+Permissions can enable or disable most menu items, as well as lock or open various elements within those menu 
+items. Default roles and predetermined profiles let you manage user experiences, even for hundreds of users, 
+and make quick changes as your busine ss needs change.  
+The default preset roles are defined as:  
+• Accounts Payable — can only access invoicing and order tracking  
+• Administrator — has full access to most areas of the site, including reporting, order history, invoice 
+history, ordering, and client administration  
+• Limited Buyer — can access search and ordering only  
+• Power User — has full access to most areas of the site, including reporting, order history, invoice 
+history and ordering  
+
+
+ 
+49                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+• Quote Only — can search for products and create quotes  
+• Reporting Administrator — has full access to reporting  
+• Standard User —has basic rights to order history, invoice history, and ordering  
+If you want to assign a role not found in the list, select Create New Custom Role. You can give the custom role 
+a name and then mark each of the permissions you want the new role to have. Roles are categorized by global 
+settings, client administration, acc ount tools, resources, product lookup, pricing, and transaction.  
+ 
+Who can have access to insight.com?  
+✓ Insight Response  
+Anyone you’d like in your organization can access insight.com. We have many different user types, including 
+admin access, custom/limited roles, and shared logins.  
+ 
+Do I need an insight.com account to use Insight’s website?  
+✓ Insight Response  
+No. You don’t need an insight.com account to access insight.com or browse our products . However, you will 
+want to log in to see your specific pricing profiles.   
+ 
+How can I delete an insight.com account?  
+✓ Insight Response  
+If you have an Insight sales representative, contact them to delete or deactivate your insight.com account. 
+Otherwise, call 1 -800-INSIGHT for assistance.  
+ 
+ 
+Productivity Improvements  
+How can your company improve productivity of purchasing activities in the IT department where 
+possible?  
+✓ Insight Response   
+Increased Efficiencies and Reduced Administrative Burden. As your strategic IT advisor, Insight will regularly 
+drive down the cost of doing business by introducing a range of procurement efficiencies spanning catalog 
+management, modernized procurement, sof tware renewals management, and more.  
+Our drive to provide continuous improvement will leverage best practices and extend added value throughout 
+your organization:  
+• Value to your procurement team with an integrated, data driven approach to all IT spend categories 
+designed to continually drive down both hard and soft costs, drive continuous improvement, and 
+deliver a frictionless client experience.  
+
+
+ 
+50                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+• Value to your end -user community with flexible, industry leading SLAs supported by robust supply 
+chain programs behind the scenes, including Client Owned Inventory (COI) programs and complete 
+Asset Centralization programs provided through Insight’s Sustainability.   
+• Value to your IT team with dedicated architect -to-architect collaboration, management of your 
+OEM/publisher ecosystem and alignment with your IT strategy.  
+ 
+Security  
+Provide list of methods and technologies used to ensure secure transactions. (E.g. Encryption, 
+Secure Socket.)  
+✓ Insight Response  
+Insight's internet connected ordering systems by default use TLS 1.2. Our key is RSA 2048 bit. Further details of 
+our certificate can be verified in any modern browser. For B2B related communications, we have more options 
+for securing data. Please consult your Account Manager if your data security needs are outside of the ordinary.  
+ 
+ 
+Supported Browsers  
+What browsers are compatible with insight.com?  
+ 
+✓ Insight Response  
+All current browsers are compatible. If you are using Internet Explorer®, we suggest using IE version 10 or newer.  
+ 
+ 
+Supported Languages  
+Is your platform/portal available in all Local Languages to support our markets?  
+ 
+✓ Insight Response  
+Insight.com, Insight’s e -procurement platform, supports the following seven languages by region:  
+• US: English  
+• Canada: English and French  Canadian  
+• Europe: English, German, Dutch, French, Italian, Spanish  
+• APAC: Insight is working to ensure Insight APAC countries will soon offer the same seamless 
+experience. Web languages in APAC are English and Chinese  
+
+
+ 
+51                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+ 
+What languages are available for order and quote support?  
+✓ Insight Response  
+Insight offers client support in the native language(s) in which each Regional Insight Office is located. In addition, 
+members of our support teams may also speak multiple languages.  
+ 
+ 
+Timeline  
+What is your standard catalog implementation timeline?  
+ 
+✓ Insight Response  
+A full B2B implementation takes 6 -8 weeks and includes client customizable site configuration, PO and Invoicing 
+map creation, and testing.  
+ 
+What is your standard Coupa punch -out catalog implementation timeline?  
+✓ Insight Response  
+Depending on what type of Coupa implementation, a full end to end PO/ASN/OC/Invoices can take a 4 -8 week 
+implementation including testing. If you are looking for a Punchout with basic map , that can take under 2 weeks 
+(usually for clients with low volume transactions).  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+52                                                                                    Insight Proprietary & Confidential. Do Not Copy or Distribute. © 2025 Insight. All Rights Reserve d 
+Case Studies  
+Proposal Professional: Please see the following link for case studies:  
+External site : https://www.insight.com/en_US/content -and-resources/client -stories.html   
+Internal site : 
+https://insightonline.sharepoint.com/sites/InsideInsight/northamerica/solutions/solutions_integrator/Lists/Client 
+Stories/ClientStoryDatabase.aspx  
+E-procurement links and content management information  
+See the e -Procurement pages on Inside.Insight:  
+https://insightonline.sharepoint.com/sites/InsideInsight/northamerica/depts_and_resources/departments/ecommer
+ce 
+Procurement on insight.com: https://www.insight.com/en_US/content -and-resources/knowledge -base/myinsight -
+faqs/e -commerce -guides/myinsight -procurement -platform.html  
+For Global details, see the Global Content document in the Global library.  
+ 
+Insight.com Knowledge Base  
+Proposal Professional: Please see Insight.com for a library of FAQs pertaining to myInsight functionality, account 
+management, ordering, etc.   
+E-Commerce How To Guides on Insight.com:  https://www.insight.com/en_US/content -and-
+resources/knowledge -base/myinsight -faqs/e -commerce -guides.html  
+Pricing & Payments How To Guides on Insight.com:  https://www.insight.com/en_US/content -and-
+resources/knowledge -base/myinsight -faqs/electronic -invoicing.html  
+Order Management How To Guides on Insight.com:  https://www.insight.com/en_US/content -and-
+resources/knowledge -base/myinsight -faqs/managing -orders.html  
+Privacy & Policy FAQs on Insight.com:  https://www.insight.com/en_US/content -and-resources/knowledge -
+base/myinsight -faqs/privacy -policies.html  
+Shipping FAQs on Insight.com:  https://www.insight.com/en_US/content -and-resources/knowledge -
+base/myinsight -faqs/shipping -information.html  
+Shopping FAQs on Insight.com:  https://www.insight.com/en_US/content -and-resources/knowledge -
+base/myinsight -faqs/shopping -for-products.html  
+Account Management FAQs on Insight.com:  https://www.insight.com/en_US/content -and-
+resources/knowledge -base/myinsight -faqs/using -your-account.html  
+ 
+ 

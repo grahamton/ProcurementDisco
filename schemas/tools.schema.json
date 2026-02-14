@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tools.schema.json",
+  "title": "Tool Specifications",
+  "type": "object",
+  "required": ["tools"],
+  "properties": {
+    "tools": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "name",
+              "description",
+              "read_only",
+              "requires_confirmation",
+              "input_schema",
+              "output_schema"
+            ],
+            "properties": {
+              "name": {"const": "get_order_status"},
+              "description": {"type": "string"},
+              "read_only": {"const": true},
+              "requires_confirmation": {"const": false},
+              "input_schema": {
+                "type": "object",
+                "required": ["order_id"],
+                "properties": {
+                  "order_id": {"type": "string", "minLength": 1},
+                  "include_items": {"type": "boolean", "default": false},
+                  "include_fulfillment": {"type": "boolean", "default": true}
+                },
+                "additionalProperties": false
+              },
+              "output_schema": {
+                "type": "object",
+                "required": ["order_id", "status", "updated_at"],
+                "properties": {
+                  "order_id": {"type": "string"},
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "PENDING",
+                      "PROCESSING",
+                      "FULFILLED",
+                      "PARTIALLY_FULFILLED",
+                      "CANCELLED",
+                      "ON_HOLD",
+                      "UNKNOWN"
+                    ]
+                  },
+                  "updated_at": {"type": "string", "format": "date-time"},
+                  "total_amount": {"type": "number"},
+                  "currency": {"type": "string", "minLength": 3, "maxLength": 3},
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": ["sku", "quantity", "status"],
+                      "properties": {
+                        "sku": {"type": "string"},
+                        "quantity": {"type": "integer", "minimum": 1},
+                        "status": {"type": "string"}
+                      },
+                      "additionalProperties": false
+                    }
+                  },
+                  "fulfillment": {
+                    "type": "object",
+                    "properties": {
+                      "carrier": {"type": "string"},
+                      "tracking_number": {"type": "string"},
+                      "status": {"type": "string"}
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "required": [
+              "name",
+              "description",
+              "read_only",
+              "requires_confirmation",
+              "input_schema",
+              "output_schema"
+            ],
+            "properties": {
+              "name": {"const": "get_invoice_status"},
+              "description": {"type": "string"},
+              "read_only": {"const": true},
+              "requires_confirmation": {"const": false},
+              "input_schema": {
+                "type": "object",
+                "required": ["invoice_id"],
+                "properties": {
+                  "invoice_id": {"type": "string", "minLength": 1, "maxLength": 128},
+                  "include_lines": {"type": "boolean", "default": false},
+                  "include_payments": {"type": "boolean", "default": true}
+                },
+                "additionalProperties": false
+              },
+              "output_schema": {
+                "type": "object",
+                "required": ["invoice_id", "status", "updated_at", "amount_due"],
+                "properties": {
+                  "invoice_id": {"type": "string"},
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "DRAFT",
+                      "ISSUED",
+                      "PARTIALLY_PAID",
+                      "PAID",
+                      "VOID",
+                      "OVERDUE",
+                      "UNKNOWN"
+                    ]
+                  },
+                  "updated_at": {"type": "string", "format": "date-time"},
+                  "amount_due": {"type": "number"},
+                  "currency": {"type": "string", "minLength": 3, "maxLength": 3},
+                  "lines": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": ["description", "amount"],
+                      "properties": {
+                        "description": {"type": "string"},
+                        "amount": {"type": "number"}
+                      },
+                      "additionalProperties": false
+                    }
+                  },
+                  "payments": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": ["amount", "paid_at"],
+                      "properties": {
+                        "amount": {"type": "number"},
+                        "paid_at": {"type": "string", "format": "date-time"},
+                        "method": {"type": "string"}
+                      },
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "required": [
+              "name",
+              "description",
+              "read_only",
+              "requires_confirmation",
+              "input_schema",
+              "output_schema"
+            ],
+            "properties": {
+              "name": {"const": "get_tracking"},
+              "description": {"type": "string"},
+              "read_only": {"const": true},
+              "requires_confirmation": {"const": false},
+              "input_schema": {
+                "type": "object",
+                "required": ["carrier", "tracking_number"],
+                "properties": {
+                  "carrier": {"type": "string", "minLength": 2},
+                  "tracking_number": {"type": "string", "minLength": 6},
+                  "include_events": {"type": "boolean", "default": true}
+                },
+                "additionalProperties": false
+              },
+              "output_schema": {
+                "type": "object",
+                "required": ["carrier", "tracking_number", "status", "updated_at"],
+                "properties": {
+                  "carrier": {"type": "string"},
+                  "tracking_number": {"type": "string"},
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "LABEL_CREATED",
+                      "IN_TRANSIT",
+                      "OUT_FOR_DELIVERY",
+                      "DELIVERED",
+                      "EXCEPTION",
+                      "RETURNED",
+                      "UNKNOWN"
+                    ]
+                  },
+                  "updated_at": {"type": "string", "format": "date-time"},
+                  "estimated_delivery": {"type": "string", "format": "date-time"},
+                  "events": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": ["timestamp", "location", "description"],
+                      "properties": {
+                        "timestamp": {"type": "string", "format": "date-time"},
+                        "location": {"type": "string"},
+                        "description": {"type": "string"}
+                      },
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  },
+  "additionalProperties": false
+}

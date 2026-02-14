@@ -1,0 +1,30 @@
+{
+  "id": "integration_formats",
+  "type": "integration",
+  "title": "Supported integration formats",
+  "summary": "Integration formats and methods include cXML, XML, OCI, EDI, xCBL, and API-based integrations.",
+  "audience": ["integration_engineer", "procurement_admin"],
+  "channels": ["edi_b2b", "punchout", "servicenow_service_bridge"],
+  "regions": ["global"],
+  "source": {
+    "source_type": "pdf",
+    "source_ref": "corpus_clean/e-procurement-guide.txt#integration-formats",
+    "last_verified": "2026-02-11"
+  },
+  "workflow": {
+    "trigger_intents": ["integration_path_select"],
+    "prerequisites": [],
+    "steps": [],
+    "exceptions": []
+  },
+  "integration": {
+    "methods": ["cxml", "xml", "oci", "edi_x12", "xcbl", "api"],
+    "supported_documents": [],
+    "constraints": [],
+    "estimated_timeline": {"min_weeks": 2, "max_weeks": 8},
+    "testing_checklist": []
+  },
+  "tool_hooks": [],
+  "faq": [],
+  "related": []
+}

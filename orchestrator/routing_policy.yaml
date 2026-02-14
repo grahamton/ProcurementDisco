@@ -1,0 +1,31 @@
+version: 0.1
+description: "Routing policy stub enforcing citation and tool gates."
+
+gates:
+  citation_gate:
+    required_for_factual_answers: true
+    on_missing_citations: "fail_closed"
+    fail_closed_response: "I don't have grounding in the ingested corpus for that. Please provide the document or identifier."
+  tool_gate:
+    require_slots: true
+    allow_state_changing_tools: false
+    on_missing_slots: "ask_clarifying_question"
+  consistency_gate:
+    deterministic_modality_selection: true
+    modality_rule_layer: true
+
+tool_requirements:
+  get_order_status:
+    required_slots: ["order_id"]
+    confirmation_required: false
+  get_invoice_status:
+    required_slots: ["invoice_id"]
+    confirmation_required: false
+  get_tracking:
+    required_slots: ["carrier", "tracking_number"]
+    confirmation_required: false
+
+responses:
+  require_citations: true
+  refuse_unsupported_actions: true
+  no_api_search_boundary: true

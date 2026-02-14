@@ -1,0 +1,121 @@
+{
+  "version": "1.0",
+  "title": "Experience Archetypes",
+  "personas": [
+    {
+      "id": "contract_bound_replenisher",
+      "name": "Contract-Bound Replenisher",
+      "job": "Get the same approved thing fast, without risk.",
+      "reality": "Search usage often indicates company standards drift or upstream failure.",
+      "agent_implications": [
+        "Default to standards lists and approved bundles.",
+        "Offer quick re-order shortcuts and confirmations.",
+        "Flag drift between standards and actual usage."
+      ],
+      "top_intents": ["reorder_approved", "approval_status", "contract_pricing"],
+      "preferred_modalities": ["portal_standards", "punchout"],
+      "ui_quick_actions": [
+        "Reorder last approved item",
+        "Show approved standards",
+        "Check approval status"
+      ],
+      "success_metrics": [
+        "time_to_reorder",
+        "percent_orders_from_standards",
+        "reduced_off_contract_requests"
+      ]
+    },
+    {
+      "id": "integrated_enterprise_buyer",
+      "name": "Integrated Enterprise Buyer",
+      "job": "Comply with policy and get out.",
+      "reality": "Search must be constrained; exposure to unmanaged SKUs creates compliance risk.",
+      "agent_implications": [
+        "Constrain discovery to approved items and contract pricing.",
+        "Surface policy checks and approval routing status.",
+        "Provide deterministic integration guidance (punchout, ServiceNow, EDI)."
+      ],
+      "top_intents": ["integration_path_select", "approval_routing_help", "punchout_end_to_end"],
+      "preferred_modalities": ["punchout", "servicenow"],
+      "ui_quick_actions": [
+        "Choose integration path",
+        "Explain approval routing",
+        "Punchout flow overview"
+      ],
+      "success_metrics": [
+        "policy_compliance_rate",
+        "approval_cycle_time",
+        "percent_controlled_channel_transactions"
+      ]
+    },
+    {
+      "id": "guided_business_buyer",
+      "name": "Guided Business Buyer",
+      "job": "Avoid making a bad decision.",
+      "reality": "Discovery must reduce anxiety, not expand choice.",
+      "agent_implications": [
+        "Provide curated options and decision support.",
+        "Explain why a choice is compliant and safe.",
+        "Minimize complexity in the buying path."
+      ],
+      "top_intents": ["guided_purchase", "compliance_explain", "approval_submit"],
+      "preferred_modalities": ["portal_guided", "portal_standards"],
+      "ui_quick_actions": [
+        "Show compliant options",
+        "Explain why this is approved",
+        "Submit for approval"
+      ],
+      "success_metrics": [
+        "decision_confidence",
+        "reduced_procurement_back_and_forth",
+        "approval_success_rate"
+      ]
+    },
+    {
+      "id": "solution_seeker",
+      "name": "Solution Seeker",
+      "job": "Solve a business or technical problem.",
+      "reality": "Non-linear journey across services, vendors, and products.",
+      "agent_implications": [
+        "Support multi-step discovery with clear waypoints.",
+        "Translate needs into procurement-ready bundles.",
+        "Route to the correct modality for complex solutions."
+      ],
+      "top_intents": ["solution_discovery", "bundle_build", "integration_path_select"],
+      "preferred_modalities": ["servicenow", "portal_guided"],
+      "ui_quick_actions": [
+        "I need a solution",
+        "Build a compliant bundle",
+        "Route me to the right channel"
+      ],
+      "success_metrics": [
+        "time_to_first_solution",
+        "percent_solutions_to_requisition",
+        "reduced_vendor_back_and_forth"
+      ]
+    },
+    {
+      "id": "researcher_influencer",
+      "name": "Researcher / Influencer",
+      "job": "Build confidence for a future decision.",
+      "reality": "High value, low conversion, long-tail impact.",
+      "agent_implications": [
+        "Provide grounded research summaries and comparisons.",
+        "Capture intent for follow-up and renewal opportunities.",
+        "Encourage low-friction next steps without pressuring purchase."
+      ],
+      "top_intents": ["summarize_options", "compare_paths", "renewals_hub_overview"],
+      "preferred_modalities": ["portal_guided"],
+      "ui_quick_actions": [
+        "Summarize options",
+        "Compare integration paths",
+        "Save this for later"
+      ],
+      "success_metrics": [
+        "content_engagement",
+        "follow_up_conversion_rate",
+        "renewal_pipeline_influence"
+      ]
+    }
+  ]
+}

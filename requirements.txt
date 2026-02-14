@@ -1,0 +1,2 @@
+# DiscoBot - stdlib only, no external dependencies
+# All dependencies are Python 3.12+ stdlib.

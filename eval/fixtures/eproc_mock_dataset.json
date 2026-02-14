@@ -1,0 +1,87 @@
+{
+  "dataset_id": "eproc-mock-v1",
+  "description": "Mock responses and citations grounded to the e-procurement guide.",
+  "responses": [
+    {
+      "id": "resp-punchout-flow",
+      "intent_id": "punchout_end_to_end",
+      "response": "Punchout flow: log in to the procurement platform, punch out to a customized catalog, add items to cart, obtain approval, send an EDI 850 PO to Insight, fulfill the order, and receive an EDI 810 invoice.",
+      "citations": [
+        {"id": 1, "ref": "corpus_clean/e-procurement-guide.txt#punchout-flow"}
+      ],
+      "tool_call": null,
+      "tool_result": null
+    },
+    {
+      "id": "resp-integration-formats",
+      "intent_id": "integration_path_select",
+      "response": "Supported integration formats include cXML, XML, OCI, EDI, xCBL, and API-based integrations. Implementation timelines range from about two to eight weeks depending on scope.",
+      "citations": [
+        {"id": 1, "ref": "corpus_clean/e-procurement-guide.txt#integration-formats"},
+        {"id": 2, "ref": "corpus_clean/e-procurement-guide.txt#implementation-timeline"}
+      ],
+      "tool_call": null,
+      "tool_result": null
+    },
+    {
+      "id": "resp-approval-routing",
+      "intent_id": "approval_routing_help",
+      "response": "Approval routing uses configurable rules (chain of command, currency tiers, wildcard rules) with requester and approver dashboards and notifications.",
+      "citations": [
+        {"id": 1, "ref": "corpus_clean/e-procurement-guide.txt#approval-routing"}
+      ],
+      "tool_call": null,
+      "tool_result": null
+    },
+    {
+      "id": "resp-custom-data",
+      "intent_id": "approval_routing_help",
+      "response": "Checkout can capture custom order data such as cost center, department, or GL codes. These fields can drive approval routing rules.",
+      "citations": [
+        {"id": 1, "ref": "corpus_clean/e-procurement-guide.txt#custom-data"}
+      ],
+      "tool_call": null,
+      "tool_result": null
+    },
+    {
+      "id": "resp-service-bridge",
+      "intent_id": "integration_path_select",
+      "response": "Service Bridge extends catalog items into ServiceNow, supports ordering inside ServiceNow, and exposes order placement, order status, invoice, and tracking APIs. Catalog content is delivered as a flat file.",
+      "citations": [
+        {"id": 1, "ref": "corpus_clean/e-procurement-guide.txt#service-bridge"}
+      ],
+      "tool_call": null,
+      "tool_result": null
+    },
+    {
+      "id": "resp-invoice-payment",
+      "intent_id": "invoice_payment_flow",
+      "response": "Invoice payment uses a landing page with login or guest options, supports ACH and debit, and redirects logged-in users to PNC Payer Express.",
+      "citations": [
+        {"id": 1, "ref": "corpus_clean/e-procurement-guide.txt#invoice-payment"}
+      ],
+      "tool_call": null,
+      "tool_result": null
+    },
+    {
+      "id": "resp-renewals",
+      "intent_id": "renewals_hub_overview",
+      "response": "Renewals Hub provides a single view of subscriptions and warranties nearing renewal and supports renewal quote requests with advance notifications.",
+      "citations": [
+        {"id": 1, "ref": "corpus_clean/e-procurement-guide.txt#renewals-hub"}
+      ],
+      "tool_call": null,
+      "tool_result": null
+    },
+    {
+      "id": "resp-security",
+      "intent_id": "integration_path_select",
+      "response": "Ordering systems use TLS 1.2 with RSA 2048-bit keys; additional B2B security requirements are coordinated with the account team.",
+      "citations": [
+        {"id": 1, "ref": "corpus_clean/e-procurement-guide.txt#security"}
+      ],
+      "tool_call": null,
+      "tool_result": null
+    }
+  ]
+}

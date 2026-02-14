@@ -1,0 +1,19 @@
+id: sample-prompt-001
+intent: integration_selection
+user_prompt: "We need approvals and automatic order status updates. What should we use?"
+required_slots:
+  - approvals_required
+  - client_system
+expected:
+  modality: punchout_or_servicenow
+  response_requirements:
+    - has_citations: true
+    - provides_checklist: true
+    - mentions_timeline_band: true
+  tool_calls:
+    allowed: false
+citations:
+  must_include:
+    - procurement_guide_or_eproc_guide
+    - kb_integration_or_servicenow
+  must_not_include: []

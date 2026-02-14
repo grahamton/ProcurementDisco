@@ -1,0 +1,63 @@
+{
+  "id": "workflow_punchout_roundtrip",
+  "type": "workflow",
+  "title": "Punchout / round-trip procurement flow",
+  "summary": "Punchout flow: log in to the procurement platform, punch out to a customized catalog, add items to cart, obtain approval, send an EDI 850 PO to Insight, fulfill the order, and receive an EDI 810 invoice.",
+  "audience": ["buyer", "procurement_admin", "integration_engineer"],
+  "channels": ["punchout", "edi_b2b"],
+  "regions": ["global"],
+  "source": {
+    "source_type": "pdf",
+    "source_ref": "corpus_clean/e-procurement-guide.txt#punchout-flow",
+    "last_verified": "2026-02-11"
+  },
+  "workflow": {
+    "trigger_intents": ["punchout_end_to_end", "integration_path_select"],
+    "prerequisites": ["client e-proc system supports punchout", "approval routing configured"],
+    "steps": [
+      {
+        "step_id": "punchout_login",
+        "user_action": "Log in to procurement platform and launch punchout to Insight catalog",
+        "system_action": "Provide customized catalog experience",
+        "artifacts": []
+      },
+      {
+        "step_id": "cart_return",
+        "user_action": "Add items to cart and return cart to procurement system",
+        "system_action": "Cart is returned for approval",
+        "artifacts": []
+      },
+      {
+        "step_id": "approval_and_po",
+        "user_action": "Obtain approval in procurement system",
+        "system_action": "Send EDI 850 purchase order to Insight",
+        "artifacts": [
+          {"artifact_type": "po", "fields": ["po_number", "line_items", "ship_to", "bill_to"]}
+        ]
+      },
+      {
+        "step_id": "fulfillment_and_invoice",
+        "user_action": "Receive product",
+        "system_action": "Insight fulfills order and sends EDI 810 invoice",
+        "artifacts": [
+          {"artifact_type": "invoice", "fields": ["invoice_number", "amount", "po_number"]}
+        ]
+      }
+    ],
+    "exceptions": []
+  },
+  "integration": {
+    "methods": ["edi_x12", "cxml", "xml", "oci", "xcbl", "api"],
+    "supported_documents": ["850", "810"],
+    "constraints": ["Punchout relies on approval routing in the client system."],
+    "estimated_timeline": {"min_weeks": 2, "max_weeks": 8},
+    "testing_checklist": [
+      "Validate punchout cart return",
+      "Test EDI 850 PO transmission",
+      "Confirm EDI 810 invoice receipt"
+    ]
+  },
+  "tool_hooks": [],
+  "faq": [],
+  "related": ["integration_formats", "workflow_approval_routing"]
+}

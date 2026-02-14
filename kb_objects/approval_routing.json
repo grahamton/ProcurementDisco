@@ -1,0 +1,42 @@
+{
+  "id": "workflow_approval_routing",
+  "type": "workflow",
+  "title": "Approval routing overview",
+  "summary": "Approval routing replaces manual requisitions with configurable rules (chain of command, currency tiers, wildcard rules), dashboards for approvers and requesters, and notifications.",
+  "audience": ["buyer", "approver", "procurement_admin"],
+  "channels": ["insight_portal"],
+  "regions": ["global"],
+  "source": {
+    "source_type": "pdf",
+    "source_ref": "corpus_clean/e-procurement-guide.txt#approval-routing",
+    "last_verified": "2026-02-11"
+  },
+  "workflow": {
+    "trigger_intents": ["approval_routing_help"],
+    "prerequisites": ["Approval rules configured", "User has appropriate role"],
+    "steps": [
+      {
+        "step_id": "submit",
+        "user_action": "Submit checkout request",
+        "system_action": "Route to approvers based on rules",
+        "artifacts": []
+      },
+      {
+        "step_id": "review",
+        "user_action": "Approver reviews request",
+        "system_action": "Update status and notify requester",
+        "artifacts": []
+      }
+    ],
+    "exceptions": [
+      {
+        "condition": "Approval missing from dashboard",
+        "resolution": "Check dashboard settings and required custom fields",
+        "escalation": "chat"
+      }
+    ]
+  },
+  "tool_hooks": [],
+  "faq": [],
+  "related": []
+}

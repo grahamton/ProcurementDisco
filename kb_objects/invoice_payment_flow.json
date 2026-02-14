@@ -1,0 +1,36 @@
+{
+  "id": "workflow_invoice_payment",
+  "type": "workflow",
+  "title": "Invoice payment flow",
+  "summary": "Invoice payment uses a landing page with login or guest options, supports ACH and debit, supports multi-invoice payments, and redirects logged-in users to PNC Payer Express.",
+  "audience": ["accounts_payable", "buyer"],
+  "channels": ["insight_portal"],
+  "regions": ["us"],
+  "source": {
+    "source_type": "pdf",
+    "source_ref": "corpus_clean/e-procurement-guide.txt#invoice-payment",
+    "last_verified": "2026-02-11"
+  },
+  "workflow": {
+    "trigger_intents": ["invoice_payment_flow"],
+    "prerequisites": ["Invoice link available"],
+    "steps": [
+      {
+        "step_id": "landing",
+        "user_action": "Open invoice link and choose login or guest",
+        "system_action": "Show payment options",
+        "artifacts": []
+      },
+      {
+        "step_id": "payment",
+        "user_action": "Pay via ACH or debit",
+        "system_action": "Redirect logged-in users to PNC Payer Express",
+        "artifacts": []
+      }
+    ],
+    "exceptions": []
+  },
+  "tool_hooks": [],
+  "faq": [],
+  "related": []
+}

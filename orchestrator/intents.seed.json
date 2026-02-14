@@ -1,0 +1,157 @@
+[
+  {
+    "intent_id": "integration_path_select",
+    "name": "Choose integration path",
+    "utterance_examples": [
+      "Which integration path should we use?",
+      "We need approvals and order status updates. What is best?"
+    ],
+    "primary_object": "integration",
+    "required_slots": [
+      "client_system",
+      "approvals_required",
+      "pricing_freshness",
+      "automation_scope",
+      "catalog_mode"
+    ],
+    "optional_slots": ["regions", "timeline_preference"],
+    "tool_actions": []
+  },
+  {
+    "intent_id": "punchout_end_to_end",
+    "name": "Explain punchout flow",
+    "utterance_examples": [
+      "Explain punchout end to end",
+      "What is the punchout flow with EDI documents?"
+    ],
+    "primary_object": "integration",
+    "required_slots": [],
+    "optional_slots": ["client_system", "document_format"],
+    "tool_actions": []
+  },
+  {
+    "intent_id": "hosted_catalog_limits",
+    "name": "Hosted catalog limits",
+    "utterance_examples": [
+      "What are hosted catalog limits?",
+      "How fresh is hosted catalog pricing?"
+    ],
+    "primary_object": "integration",
+    "required_slots": [],
+    "optional_slots": ["sku_count", "pricing_freshness"],
+    "tool_actions": []
+  },
+  {
+    "intent_id": "edi_docs_needed",
+    "name": "EDI docs for automation",
+    "utterance_examples": [
+      "Which EDI docs are required?",
+      "What documents do we need for full automation?"
+    ],
+    "primary_object": "integration",
+    "required_slots": [],
+    "optional_slots": ["include_820"],
+    "tool_actions": []
+  },
+  {
+    "intent_id": "approval_routing_help",
+    "name": "Approval routing overview",
+    "utterance_examples": [
+      "How does approval routing work?",
+      "My approval is not showing up."
+    ],
+    "primary_object": "approval",
+    "required_slots": [],
+    "optional_slots": ["workflow_stage", "workgroup", "missing_fields"],
+    "tool_actions": []
+  },
+  {
+    "intent_id": "roles_permissions_troubleshooting",
+    "name": "Roles and permissions troubleshooting",
+    "utterance_examples": [
+      "Why can’t I see Pay Now?",
+      "What role gives access to approvals?"
+    ],
+    "primary_object": "approval",
+    "required_slots": [],
+    "optional_slots": ["role_name", "feature_name"],
+    "tool_actions": []
+  },
+  {
+    "intent_id": "asn_definition",
+    "name": "ASN definition",
+    "utterance_examples": [
+      "What is an ASN?",
+      "Who receives ASNs and what do they include?"
+    ],
+    "primary_object": "asn",
+    "required_slots": [],
+    "optional_slots": ["recipient_type", "order_channel"],
+    "tool_actions": []
+  },
+  {
+    "intent_id": "order_status",
+    "name": "Order status and escalation",
+    "utterance_examples": [
+      "Where is my order?",
+      "Check the status of PO 12345."
+    ],
+    "primary_object": "po",
+    "required_slots": ["order_id"],
+    "optional_slots": ["order_channel", "tracking_number", "carrier"],
+    "tool_actions": [
+      {
+        "tool": "get_order_status",
+        "args_schema": {"order_id": "string"}
+      }
+    ]
+  },
+  {
+    "intent_id": "order_change_vs_return",
+    "name": "Change order vs return",
+    "utterance_examples": [
+      "Can I change my order?",
+      "It already shipped, what do I do?"
+    ],
+    "primary_object": "shipment",
+    "required_slots": ["shipment_state"],
+    "optional_slots": ["reason"],
+    "tool_actions": []
+  },
+  {
+    "intent_id": "invoice_payment_flow",
+    "name": "Invoice payment flow",
+    "utterance_examples": [
+      "How do I pay an invoice online?",
+      "Can I pay as guest?"
+    ],
+    "primary_object": "invoice",
+    "required_slots": [],
+    "optional_slots": ["login_state", "payment_method"],
+    "tool_actions": []
+  },
+  {
+    "intent_id": "renewals_hub_overview",
+    "name": "Renewals Hub overview",
+    "utterance_examples": [
+      "What is Renewals Hub?",
+      "How do I request a renewal quote?"
+    ],
+    "primary_object": "renewal",
+    "required_slots": [],
+    "optional_slots": ["quote_needed", "renewal_window"],
+    "tool_actions": []
+  },
+  {
+    "intent_id": "shipping_constraints",
+    "name": "Shipping constraints",
+    "utterance_examples": [
+      "What are the shipping cutoff times?",
+      "Do you offer Saturday delivery or will call?"
+    ],
+    "primary_object": "shipment",
+    "required_slots": [],
+    "optional_slots": ["delivery_method", "cutoff_time"],
+    "tool_actions": []
+  }
+]

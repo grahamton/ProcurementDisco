@@ -1,0 +1,23 @@
+{
+  "id": "feature_renewals_hub",
+  "type": "feature",
+  "title": "Renewals Hub overview",
+  "summary": "Renewals Hub provides a single view of subscriptions and warranties nearing renewal, supports renewal quote requests, and provides advance renewal notifications.",
+  "audience": ["buyer", "procurement_admin"],
+  "channels": ["insight_portal"],
+  "regions": ["global"],
+  "source": {
+    "source_type": "pdf",
+    "source_ref": "corpus_clean/e-procurement-guide.txt#renewals-hub",
+    "last_verified": "2026-02-11"
+  },
+  "workflow": {
+    "trigger_intents": ["renewals_hub_overview"],
+    "prerequisites": [],
+    "steps": [],
+    "exceptions": []
+  },
+  "tool_hooks": [],
+  "faq": [],
+  "related": []
+}

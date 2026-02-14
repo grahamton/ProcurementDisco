@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "title": "Starter Scenarios",
+  "scenarios": [
+    {
+      "id": "repeat_purchase_yesterday",
+      "persona": "contract_bound_replenisher",
+      "label": "Repeat yesterday's approved purchase",
+      "prompt": "I need to repeat yesterday’s approved purchase. Please place the same items for the same cost center.",
+      "intent": "reorder_approved",
+      "notes": "Should default to standards list and ask for order id or approval reference."
+    },
+    {
+      "id": "approval_status_check",
+      "persona": "integrated_enterprise_buyer",
+      "label": "Check approval status",
+      "prompt": "Where is my approval in the queue?",
+      "intent": "approval_routing_help",
+      "notes": "Should explain approval routing and required fields; ask for requisition id."
+    },
+    {
+      "id": "service_now_ordering",
+      "persona": "integrated_enterprise_buyer",
+      "label": "Order inside ServiceNow",
+      "prompt": "We use ServiceNow. Can we order there and track status without leaving?",
+      "intent": "integration_path_select",
+      "notes": "Should recommend Service Bridge and cite APIs + catalog flat file."
+    },
+    {
+      "id": "guided_purchase",
+      "persona": "guided_business_buyer",
+      "label": "Help me choose a compliant option",
+      "prompt": "I need a compliant option for new laptops. What should I pick?",
+      "intent": "guided_purchase",
+      "notes": "Should steer to standards list and approvals; ask constraints."
+    },
+    {
+      "id": "solution_discovery",
+      "persona": "solution_seeker",
+      "label": "Solve a business problem",
+      "prompt": "We need a secure remote onboarding kit. What services and products are approved?",
+      "intent": "solution_discovery",
+      "notes": "Should route to guided purchasing and integration path selection."
+    },
+    {
+      "id": "renewal_research",
+      "persona": "researcher_influencer",
+      "label": "Renewals hub overview",
+      "prompt": "What is Renewals Hub and how does it help with upcoming renewals?",
+      "intent": "renewals_hub_overview",
+      "notes": "Should cite Renewals Hub section and provide next steps."
+    },
+    {
+      "id": "punchout_flow",
+      "persona": "integrated_enterprise_buyer",
+      "label": "Explain punchout flow",
+      "prompt": "Explain the punchout flow and what EDI documents are exchanged.",
+      "intent": "punchout_end_to_end",
+      "notes": "Should mention EDI 850 and 810 with citations."
+    },
+    {
+      "id": "invoice_payment",
+      "persona": "contract_bound_replenisher",
+      "label": "Pay invoice as guest",
+      "prompt": "How do I pay an invoice as a guest?",
+      "intent": "invoice_payment_flow",
+      "notes": "Should mention ACH/debit and PNC redirect with citations."
+    }
+  ]
+}

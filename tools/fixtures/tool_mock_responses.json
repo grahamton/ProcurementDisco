@@ -1,0 +1,46 @@
+{
+  "get_order_status": [
+    {
+      "order_id": "12345",
+      "status": "PROCESSING",
+      "updated_at": "2026-02-11T20:15:00Z",
+      "fulfillment": {"status": "PENDING"}
+    },
+    {
+      "order_id": "98765",
+      "status": "FULFILLED",
+      "updated_at": "2026-02-10T18:05:00Z",
+      "fulfillment": {"status": "DELIVERED"}
+    }
+  ],
+  "get_invoice_status": [
+    {
+      "invoice_id": "INV-90210",
+      "status": "ISSUED",
+      "updated_at": "2026-02-11T20:15:00Z",
+      "amount_due": 1200.5,
+      "currency": "USD"
+    },
+    {
+      "invoice_id": "INV-55421",
+      "status": "PAID",
+      "updated_at": "2026-02-09T12:30:00Z",
+      "amount_due": 0.0,
+      "currency": "USD"
+    }
+  ],
+  "get_tracking": [
+    {
+      "carrier": "FedEx",
+      "tracking_number": "999999999999",
+      "status": "IN_TRANSIT",
+      "updated_at": "2026-02-11T20:15:00Z"
+    },
+    {
+      "carrier": "UPS",
+      "tracking_number": "1Z999999",
+      "status": "DELIVERED",
+      "updated_at": "2026-02-08T09:10:00Z"
+    }
+  ]
+}

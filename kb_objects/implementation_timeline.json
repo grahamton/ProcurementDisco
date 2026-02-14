@@ -1,0 +1,23 @@
+{
+  "id": "policy_implementation_timeline",
+  "type": "policy",
+  "title": "Implementation timelines",
+  "summary": "Implementation timelines: automation in ~2 weeks, new client implementation in ~6 weeks, new vendor in ~8 weeks.",
+  "audience": ["procurement_admin", "integration_engineer"],
+  "channels": ["punchout", "edi_b2b", "servicenow_service_bridge"],
+  "regions": ["global"],
+  "source": {
+    "source_type": "pdf",
+    "source_ref": "corpus_clean/e-procurement-guide.txt#implementation-timeline",
+    "last_verified": "2026-02-11"
+  },
+  "workflow": {
+    "trigger_intents": ["integration_path_select"],
+    "prerequisites": [],
+    "steps": [],
+    "exceptions": []
+  },
+  "tool_hooks": [],
+  "faq": [],
+  "related": []
+}

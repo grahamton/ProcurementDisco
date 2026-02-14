@@ -1,0 +1,23 @@
+{
+  "id": "feature_custom_data_capture",
+  "type": "feature",
+  "title": "Custom data capture at checkout",
+  "summary": "Checkout can capture custom order-level data such as cost center, department, or GL codes, validate formats, and use these fields to drive approval routing.",
+  "audience": ["buyer", "procurement_admin"],
+  "channels": ["insight_portal"],
+  "regions": ["global"],
+  "source": {
+    "source_type": "pdf",
+    "source_ref": "corpus_clean/e-procurement-guide.txt#custom-data",
+    "last_verified": "2026-02-11"
+  },
+  "workflow": {
+    "trigger_intents": ["approval_routing_help"],
+    "prerequisites": [],
+    "steps": [],
+    "exceptions": []
+  },
+  "tool_hooks": [],
+  "faq": [],
+  "related": []
+}

@@ -1,0 +1,26 @@
+{
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Explain the punchout flow end to end and which EDI documents appear."
+    },
+    {
+      "role": "assistant",
+      "content": "Punchout flow: log in to the procurement platform, punch out to a customized catalog, add items to cart, obtain approval, send an EDI 850 PO to Insight, fulfill the order, and receive an EDI 810 invoice.",
+      "citations": [
+        {"id": 1, "ref": "corpus_clean/e-procurement-guide.txt#punchout-flow"}
+      ]
+    },
+    {
+      "role": "user",
+      "content": "We operate in ServiceNow. Can we order from ServiceNow and track status there?"
+    },
+    {
+      "role": "assistant",
+      "content": "Service Bridge extends catalog items into ServiceNow, supports ordering inside ServiceNow, and exposes order placement, order status, invoice, and tracking APIs. Catalog content is delivered as a flat file.",
+      "citations": [
+        {"id": 1, "ref": "corpus_clean/e-procurement-guide.txt#service-bridge"}
+      ]
+    }
+  ]
+}

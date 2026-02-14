@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+tools/audit.log
+corpus_raw/
+.opencode/
+.claude/
+node_modules/
+*.pdf

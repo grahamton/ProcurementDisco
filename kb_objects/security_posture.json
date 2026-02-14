@@ -1,0 +1,23 @@
+{
+  "id": "policy_security_posture",
+  "type": "policy",
+  "title": "Security posture",
+  "summary": "Ordering systems use TLS 1.2 with RSA 2048-bit keys; additional B2B security requirements are handled with the account team.",
+  "audience": ["it_admin", "integration_engineer"],
+  "channels": ["edi_b2b", "insight_portal"],
+  "regions": ["global"],
+  "source": {
+    "source_type": "pdf",
+    "source_ref": "corpus_clean/e-procurement-guide.txt#security",
+    "last_verified": "2026-02-11"
+  },
+  "workflow": {
+    "trigger_intents": [],
+    "prerequisites": [],
+    "steps": [],
+    "exceptions": []
+  },
+  "tool_hooks": [],
+  "faq": [],
+  "related": []
+}

@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kb_object.schema.json",
+  "title": "KB Object",
+  "type": "object",
+  "required": ["id", "type", "title", "summary", "channels", "source"],
+  "properties": {
+    "id": {"type": "string"},
+    "type": {
+      "type": "string",
+      "enum": [
+        "service",
+        "feature",
+        "workflow",
+        "integration",
+        "policy",
+        "faq",
+        "ui_element",
+        "report",
+        "role",
+        "permission",
+        "glossary"
+      ]
+    },
+    "title": {"type": "string"},
+    "summary": {"type": "string"},
+    "audience": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "buyer",
+          "approver",
+          "accounts_payable",
+          "procurement_admin",
+          "it_admin",
+          "integration_engineer",
+          "sales_rep"
+        ]
+      }
+    },
+    "channels": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "insight_portal",
+          "punchout",
+          "hosted_catalog",
+          "edi_b2b",
+          "servicenow_service_bridge",
+          "chat_virtual_agent"
+        ]
+      }
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["global", "us", "canada", "emea", "apac"]
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["source_type", "source_ref", "last_verified"],
+      "properties": {
+        "source_type": {"type": "string", "enum": ["pdf", "knowledge_base_article", "service_page"]},
+        "source_ref": {"type": "string"},
+        "last_verified": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}
+      },
+      "additionalProperties": false
+    },
+    "workflow": {
+      "type": "object",
+      "properties": {
+        "trigger_intents": {"type": "array", "items": {"type": "string"}},
+        "prerequisites": {"type": "array", "items": {"type": "string"}},
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["step_id"],
+            "properties": {
+              "step_id": {"type": "string"},
+              "user_action": {"type": "string"},
+              "system_action": {"type": "string"},
+              "decision_points": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["question", "options"],
+                  "properties": {
+                    "question": {"type": "string"},
+                    "options": {"type": "array", "items": {"type": "string"}},
+                    "routes_to": {"type": "array", "items": {"type": "string"}}
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "artifacts": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["artifact_type"],
+                  "properties": {
+                    "artifact_type": {"type": "string", "enum": ["po", "invoice", "asn", "idoc", "quote", "report"]},
+                    "fields": {"type": "array", "items": {"type": "string"}}
+                  },
+                  "additionalProperties": false
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "exceptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["condition", "resolution"],
+            "properties": {
+              "condition": {"type": "string"},
+              "resolution": {"type": "string"},
+              "escalation": {"type": "string", "enum": ["chat", "phone", "ticket", "account_team"]}
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "integration": {
+      "type": "object",
+      "properties": {
+        "methods": {
+          "type": "array",
+          "items": {"type": "string", "enum": ["cxml", "edi_x12", "xml", "api", "oci", "xcbl", "flat_file_sftp"]}
+        },
+        "supported_documents": {
+          "type": "array",
+          "items": {"type": "string", "enum": ["850", "810", "855", "856", "860", "997", "820"]}
+        },
+        "constraints": {"type": "array", "items": {"type": "string"}},
+        "estimated_timeline": {
+          "type": "object",
+          "properties": {
+            "min_weeks": {"type": "integer", "minimum": 0},
+            "max_weeks": {"type": "integer", "minimum": 0}
+          },
+          "additionalProperties": false
+        },
+        "testing_checklist": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "security": {
+      "type": "object",
+      "properties": {
+        "transport": {"type": "array", "items": {"type": "string"}},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "tool_hooks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tool_name", "required_user_context", "confirmation_required"],
+        "properties": {
+          "tool_name": {
+            "type": "string",
+            "enum": [
+              "get_order_status",
+              "create_order",
+              "get_invoice_status",
+              "get_tracking",
+              "request_quote",
+              "renewals_quote_request"
+            ]
+          },
+          "required_user_context": {"type": "array", "items": {"type": "string"}},
+          "confirmation_required": {"type": "boolean"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "faq": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["q", "a"],
+        "properties": {
+          "q": {"type": "string"},
+          "a": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "related": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

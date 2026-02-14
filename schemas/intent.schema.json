@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "intent.schema.json",
+  "title": "Intent",
+  "type": "object",
+  "required": ["intent_id", "name", "utterance_examples", "primary_object", "required_slots"],
+  "properties": {
+    "intent_id": {"type": "string"},
+    "name": {"type": "string"},
+    "utterance_examples": {"type": "array", "items": {"type": "string"}},
+    "primary_object": {
+      "type": "string",
+      "enum": ["cart", "requisition", "approval", "po", "asn", "shipment", "invoice", "renewal", "integration"]
+    },
+    "primary_kb_object_id": {"type": "string"},
+    "required_slots": {"type": "array", "items": {"type": "string"}},
+    "optional_slots": {"type": "array", "items": {"type": "string"}},
+    "tool_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tool", "args_schema"],
+        "properties": {
+          "tool": {"type": "string"},
+          "args_schema": {"type": "object"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

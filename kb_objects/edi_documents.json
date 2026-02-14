@@ -1,0 +1,30 @@
+{
+  "id": "integration_edi_docs",
+  "type": "integration",
+  "title": "EDI documents referenced in punchout",
+  "summary": "The punchout flow references EDI 850 (purchase order) and EDI 810 (invoice).",
+  "audience": ["integration_engineer", "procurement_admin"],
+  "channels": ["edi_b2b"],
+  "regions": ["global"],
+  "source": {
+    "source_type": "pdf",
+    "source_ref": "corpus_clean/e-procurement-guide.txt#punchout-flow",
+    "last_verified": "2026-02-11"
+  },
+  "workflow": {
+    "trigger_intents": ["edi_docs_needed"],
+    "prerequisites": [],
+    "steps": [],
+    "exceptions": []
+  },
+  "integration": {
+    "methods": ["edi_x12"],
+    "supported_documents": ["850", "810"],
+    "constraints": ["Only 850 and 810 are explicitly referenced in the guide."],
+    "estimated_timeline": {"min_weeks": 2, "max_weeks": 8},
+    "testing_checklist": ["Validate 850/810 mapping"]
+  },
+  "tool_hooks": [],
+  "faq": [],
+  "related": []
+}
