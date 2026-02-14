@@ -3,7 +3,13 @@ import os
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from urllib.parse import urlparse
 
+from orchestrator.logger import get_logger
 from orchestrator.router import Orchestrator
+
+_log = get_logger("orchestrator.api_server")
+
+_BASE_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+_orchestrator = Orchestrator(_BASE_PATH)
 
 
 class ApiHandler(BaseHTTPRequestHandler):
@@ -36,15 +42,18 @@ class ApiHandler(BaseHTTPRequestHandler):
         if not prompt:
             self._send(400, {"error": "Prompt is required"})
             return
-        base_path = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-        orchestrator = Orchestrator(base_path)
-        result = orchestrator.handle(prompt)
-        self._send(200, result)
+        _log.info("POST /api/chat prompt_length=%d", len(prompt))
+        try:
+            result = _orchestrator.handle(prompt)
+            self._send(200, result)
+        except Exception:
+            _log.error("unhandled_error", exc_info=True)
+            self._send(500, {"error": "Internal server error"})
 
 
 def run(host="127.0.0.1", port=8000):
     server = HTTPServer((host, port), ApiHandler)
-    print(f"API server listening on http://{host}:{port}")
+    _log.info("server listening host=%s port=%d", host, port)
     server.serve_forever()
 
 

@@ -61,6 +61,23 @@ body {
   background: #e9e0d5;
 }
 
+.message.error {
+  background: #fde8e8;
+  color: #9b1c1c;
+  border: 1px solid #f5c6c6;
+}
+
+.message.thinking {
+  color: #8b8072;
+  font-style: italic;
+}
+
+.message.tool {
+  background: #e8f0e8;
+  font-family: monospace;
+  font-size: 14px;
+}
+
 .input-row {
   display: flex;
   gap: 12px;
@@ -84,6 +101,11 @@ body {
   cursor: pointer;
 }
 
+.input-row button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
 .panel {
   margin-top: 24px;
   background: #fff;
@@ -94,4 +116,23 @@ body {
 
 .panel h2 {
   margin-top: 0;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 16px 12px 32px;
+  }
+  .hero h1 {
+    font-size: 24px;
+  }
+  .scenario-bar {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+  .input-row {
+    flex-direction: column;
+  }
+  .input-row button {
+    width: 100%;
+  }
 }

@@ -3,11 +3,12 @@ const promptInput = document.getElementById("prompt");
 const messages = document.getElementById("messages");
 const citationsList = document.getElementById("citations");
 const scenarioBar = document.getElementById("scenario-bar");
+const sendButton = form.querySelector("button");
 
 const scenarios = [
   {
     label: "Repeat yesterday's purchase",
-    prompt: "I need to repeat yesterday’s approved purchase. Please place the same items for the same cost center."
+    prompt: "I need to repeat yesterday's approved purchase. Please place the same items for the same cost center."
   },
   {
     label: "Check approval status",
@@ -37,6 +38,7 @@ const addMessage = (text, role) => {
   div.textContent = text;
   messages.appendChild(div);
   messages.scrollTop = messages.scrollHeight;
+  return div;
 };
 
 const renderCitations = (citations) => {
@@ -49,16 +51,28 @@ const renderCitations = (citations) => {
 };
 
 const fetchResponse = async (prompt) => {
-  const response = await fetch("http://127.0.0.1:8000/api/chat", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ prompt })
-  });
-  if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.error || "Request failed");
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 10000);
+  try {
+    const response = await fetch("http://127.0.0.1:8000/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ prompt }),
+      signal: controller.signal
+    });
+    clearTimeout(timeout);
+    if (!response.ok) {
+      const error = await response.json();
+      throw new Error(error.error || "Request failed");
+    }
+    return response.json();
+  } catch (err) {
+    clearTimeout(timeout);
+    if (err.name === "AbortError") {
+      throw new Error("Request timed out. Please try again.");
+    }
+    throw err;
   }
-  return response.json();
 };
 
 form.addEventListener("submit", async (event) => {
@@ -66,15 +80,26 @@ form.addEventListener("submit", async (event) => {
   const prompt = promptInput.value.trim();
   if (!prompt) return;
   addMessage(prompt, "user");
+  promptInput.value = "";
+  sendButton.disabled = true;
+  sendButton.textContent = "...";
+  const thinkingDiv = addMessage("Thinking...", "assistant thinking");
   try {
     const result = await fetchResponse(prompt);
+    messages.removeChild(thinkingDiv);
+    if (result.tool_call) {
+      addMessage(`Tool: ${result.tool_call.tool}(${JSON.stringify(result.tool_call.args)})`, "tool");
+    }
     addMessage(result.response, "assistant");
     renderCitations(result.citations || []);
   } catch (error) {
-    addMessage(`Error: ${error.message}`, "assistant");
+    messages.removeChild(thinkingDiv);
+    addMessage(`Error: ${error.message}`, "error");
     renderCitations([]);
+  } finally {
+    sendButton.disabled = false;
+    sendButton.textContent = "Send";
   }
-  promptInput.value = "";
 });
 
 const renderScenarios = () => {
