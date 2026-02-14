@@ -5,6 +5,7 @@ __pycache__/
 tools/audit.log
 corpus_raw/
 .opencode/
+.openwork/
 .claude/
 node_modules/
 *.pdf
